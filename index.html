@@ -26,8 +26,10 @@
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="打开导航菜单"><span></span><span></span></button>
       <nav id="site-nav" class="site-nav" aria-label="主导航">
         <a href="#research">研究兴趣</a>
-        <a href="#publications">学术论文</a>
-        <a href="#experience">个人经历</a>
+        <a href="#publications">论文</a>
+        <a href="#projects">项目与成果</a>
+        <a href="#experience">经历与荣誉</a>
+        <a href="#media">媒体</a>
         <a class="nav-contact" href="#contact">与我联系 <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
@@ -89,7 +91,7 @@
       <aside class="current-project" aria-labelledby="current-project-title">
         <div class="project-label"><span class="status-dot" aria-hidden="true"></span>在研项目 <span>2026</span></div>
         <h3 id="current-project-title">基于物理信息神经网络与热成像的<br class="desktop-break">太阳帆在轨热参数反演研究</h3>
-        <p>项目主持 · 连接物理约束、热成像观测与参数反演</p>
+        <p>项目主持 · 校级大学生创新训练计划（省级推荐）</p>
         <svg viewBox="0 0 180 120" class="project-art" fill="none" aria-hidden="true" focusable="false"><path d="M18 91L91 17L162 91L91 109Z"/><path d="M91 17V109M18 91H162M55 53L126 101M127 53L55 101"/><circle cx="91" cy="91" r="5"/></svg>
       </aside>
     </section>
@@ -97,60 +99,194 @@
     <section id="publications" class="publications section-space" aria-labelledby="publications-title">
       <div class="section-shell">
         <div class="section-heading">
-          <div><p class="eyebrow">02 / SELECTED PUBLICATIONS</p><h2 id="publications-title">学术论文</h2></div>
-          <span class="section-note">以正式发表版本为准</span>
+          <div><p class="eyebrow">02 / PUBLICATIONS &amp; MANUSCRIPTS</p><h2 id="publications-title">论文与研究稿</h2></div>
+          <span class="section-note">分别标注正式发表、录用、投稿与研究稿状态</span>
         </div>
-        <div class="publication-list">
-          <article class="publication">
+        <div class="publication-filters" role="group" aria-label="按论文状态筛选">
+          <button type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button type="button" data-filter="published" aria-pressed="false">已发表</button>
+          <button type="button" data-filter="accepted" aria-pressed="false">会议与预录用</button>
+          <button type="button" data-filter="submitted" aria-pressed="false">在投记录</button>
+          <button type="button" data-filter="manuscript" aria-pressed="false">在研稿件</button>
+        </div>
+        <p class="filter-result sr-only" role="status" aria-live="polite"></p>
+        <div class="publication-list" id="publication-list">
+          <article class="publication" data-status="published">
             <div class="publication-date"><span>2026</span><span>09.19</span></div>
             <div class="publication-main">
-              <p class="publication-venue">Advances in Astronautics <span>·</span> 第二作者</p>
+              <p class="publication-venue"><span class="status-label is-published">已发表</span> Advances in Astronautics <span>·</span> 第二作者</p>
               <h3 lang="en"><a href="https://doi.org/10.1007/s42423-026-00238-1" target="_blank" rel="noopener noreferrer">Monocular Visual Measurement of a Docking-Interface Marker for CubeSat Approach to a Solar-Sail Platform<span class="sr-only">，在新标签页打开论文</span></a></h3>
               <a class="doi-link" href="https://doi.org/10.1007/s42423-026-00238-1" target="_blank" rel="noopener noreferrer">DOI: 10.1007/s42423-026-00238-1 <span aria-hidden="true">↗</span><span class="sr-only">，在新标签页打开</span></a>
             </div>
             <a class="publication-arrow" href="https://doi.org/10.1007/s42423-026-00238-1" target="_blank" rel="noopener noreferrer" aria-label="打开第一篇论文 DOI，新标签页">↗</a>
           </article>
-          <article class="publication">
+          <article class="publication" data-status="published">
             <div class="publication-date"><span>2026</span><span>07.22</span></div>
             <div class="publication-main">
-              <p class="publication-venue">Electronics 15(14), 3226 <span>·</span> 第三作者</p>
+              <p class="publication-venue"><span class="status-label is-published">已发表</span> Electronics 15(14), 3226 <span>·</span> 第三作者</p>
               <h3 lang="en"><a href="https://doi.org/10.3390/electronics15143226" target="_blank" rel="noopener noreferrer">HCUNet: Hierarchical Consistency-Based Uncertainty Quantification Network for UAV Fault Diagnosis<span class="sr-only">，在新标签页打开论文</span></a></h3>
               <a class="doi-link" href="https://doi.org/10.3390/electronics15143226" target="_blank" rel="noopener noreferrer">DOI: 10.3390/electronics15143226 <span aria-hidden="true">↗</span><span class="sr-only">，在新标签页打开</span></a>
             </div>
             <a class="publication-arrow" href="https://doi.org/10.3390/electronics15143226" target="_blank" rel="noopener noreferrer" aria-label="打开第二篇论文 DOI，新标签页">↗</a>
+          </article>
+          <article class="publication" data-status="accepted">
+            <div class="publication-date"><span>2026</span><span>预录用</span></div>
+            <div class="publication-main">
+              <p class="publication-venue"><span class="status-label is-accepted">条件性预录用</span> 中国水运 <span>·</span> 第二作者</p>
+              <h3>基于CFD的船舶动力响应预测方法研究</h3>
+              <p class="publication-description">船舶动力响应的计算流体力学建模与预测。已获预录用通知，正式发表情况尚待确认。</p>
+            </div>
+          </article>
+          <article class="publication" data-status="accepted">
+            <div class="publication-date"><span>2025</span><span>08.10</span></div>
+            <div class="publication-main">
+              <p class="publication-venue"><span class="status-label is-accepted">会议录用 · 口头报告</span> 第一作者</p>
+              <h3>考虑太阳光压的日-地-L1点太阳帆超级计算机系统设计</h3>
+              <p class="publication-description">中国宇航学会空间太阳能电站专业委员会2025年学术交流会录用并安排口头报告。面向日地 L1 点空间算力平台的系统设计探索。</p>
+            </div>
+          </article>
+          <article class="publication" data-status="submitted">
+            <div class="publication-date"><span>2026</span><span>08月记录</span></div>
+            <div class="publication-main">
+              <p class="publication-venue"><span class="status-label is-submitted">在投记录 · 已提交</span> 第一作者</p>
+              <h3 lang="en">Reaction–Diffusion Image Segmentation Method Based on the Overdamped-Limit Sine-Gordon Model</h3>
+              <p class="publication-description">基于过阻尼极限 Sine–Gordon 模型的反应扩散图像分割方法。</p>
+              <p class="record-note">最近可核验记录：2026.08；当前状态待更新。</p>
+            </div>
+          </article>
+          <article class="publication" data-status="manuscript">
+            <div class="publication-date"><span>2026</span><span>10月稿</span></div>
+            <div class="publication-main">
+              <p class="publication-venue"><span class="status-label">在研稿件</span> 第一作者兼通讯作者</p>
+              <h3 lang="en">Order reduction in Strang splitting of a cusp double-well phase-field model: exact defect, sharp first-order constant, and a regularization threshold</h3>
+              <p class="publication-description">尖点双阱相场模型 Strang 分裂的阶数退化、误差结构与正则化阈值。</p>
+            </div>
+          </article>
+          <article class="publication" data-status="manuscript">
+            <div class="publication-date"><span>2026</span><span>09月稿</span></div>
+            <div class="publication-main">
+              <p class="publication-venue"><span class="status-label">在研稿件</span> 第一作者兼通讯作者</p>
+              <h3 lang="en">Finite-scale identifiability and feasibility-boundary calibration for point-driven phase-field interface reconstruction</h3>
+              <p class="publication-description">点驱动相场界面重建的有限尺度可辨识性与可行性边界校准。</p>
+            </div>
+          </article>
+          <article class="publication" data-status="manuscript">
+            <div class="publication-date"><span>2026</span><span>10月稿</span></div>
+            <div class="publication-main">
+              <p class="publication-venue"><span class="status-label">在研稿件</span> 第二作者</p>
+              <h3>基于Allen–Cahn方程的新型无监督聚类算法</h3>
+              <p class="publication-description">基于 Allen–Cahn 方程的无监督聚类方法。</p>
+            </div>
+          </article>
+          <article class="publication" data-status="manuscript">
+            <div class="publication-date"><span>2026</span><span>10月稿</span></div>
+            <div class="publication-main">
+              <p class="publication-venue"><span class="status-label">在研稿件</span> 第一作者</p>
+              <h3>太阳帆太空算力平台中立方星算力模块热-姿耦合建模与可靠度评估方法</h3>
+              <p class="publication-description">围绕立方星算力模块的热与姿态耦合，开展模型构建与可靠度评估研究。</p>
+            </div>
           </article>
         </div>
         <a class="text-link orcid-link" href="https://orcid.org/0009-0005-3231-6346" target="_blank" rel="noopener noreferrer">在 ORCID 查看研究档案 <span aria-hidden="true">↗</span><span class="sr-only">，在新标签页打开</span></a>
       </div>
     </section>
 
-    <section id="experience" class="experience section-shell section-space" aria-labelledby="experience-title">
+    <section id="projects" class="projects section-shell section-space" aria-labelledby="projects-title">
       <div class="section-heading">
-        <div><p class="eyebrow">03 / EXPERIENCE &amp; HONORS</p><h2 id="experience-title">成长与经历</h2></div>
+        <div><p class="eyebrow">03 / PROJECTS &amp; INTELLECTUAL PROPERTY</p><h2 id="projects-title">项目与成果</h2></div>
+        <p class="section-intro">从研究探索到应用实践，<br>记录具体工作与承担的角色。</p>
+      </div>
+      <div class="project-entries">
+        <article class="project-entry"><div class="entry-meta">2026 <span>科研项目 · 主持</span></div><div><h3>太阳帆在轨热参数反演</h3><p>基于物理信息神经网络与热成像，研究太阳帆在轨热参数反演。校级大学生创新训练计划项目，省级推荐。</p></div></article>
+        <article class="project-entry"><div class="entry-meta">2025 <span>科研项目 · 成员</span></div><div><h3>雷达反射率因子 EnKF 直接同化</h3><p>参与“基于双参微物理方案的雷达反射率因子EnKF直接同化在台风预报中的应用研究”。江苏省大学生创新训练计划项目。</p></div></article>
+        <article class="project-entry"><div class="entry-meta">2025 <span>创新创业 · 负责人</span></div><div><h3>光帆零碳超算</h3><p>面向空间算力基础设施的概念设计与系统研究，围绕太阳帆平台、能源与计算协同展开探索。</p><p class="project-note">列入学校大学生创业扶持基金拟资助公示，拟资助 5,000 元。</p></div></article>
+        <article class="project-entry"><div class="entry-meta">2025 <span>创新创业 · 负责人</span></div><div><h3>稚护灵环</h3><p>面向分离焦虑场景的智能手环项目，获准入驻南京信息工程大学大学生创业园。</p><p class="project-note">列入学校大学生创业扶持基金拟资助公示，拟资助 2,000 元。</p></div></article>
+      </div>
+      <div class="subsection-heading"><h3>专利与软件著作权</h3><span lang="en">PATENT &amp; SOFTWARE</span></div>
+      <div class="ip-list">
+        <article class="ip-entry"><span class="ip-type">发明专利</span><div><h4>一种基于深度学习的服务器集群能耗优化调整方法和系统</h4><p>2025.12.23 授权 · 第三发明人 · 专利权人：南京信息工程大学</p><a class="registration-id patent-link" href="https://patents.google.com/patent/CN120994043B/zh" target="_blank" rel="noopener noreferrer">CN120994043B <span aria-hidden="true">↗</span><span class="sr-only">，在新标签页打开专利公开记录</span></a></div></article>
+        <article class="ip-entry"><span class="ip-type">软件著作权</span><div><h4>面向空间环境的科学计算容错与自愈中间件系统 V1.0</h4><p>2026.04.17 登记 · 共同著作权人，署名第2位</p><span class="registration-id">2026SR0569756</span></div></article>
+        <article class="ip-entry"><span class="ip-type">软件著作权</span><div><h4>刺绣数字化识别保存系统（智绣云鉴）V1.0</h4><p>2025.09.04 登记 · 共同著作权人，署名第1位</p><span class="registration-id">2025SR1700403</span></div></article>
+        <article class="ip-entry"><span class="ip-type">软件著作权</span><div><h4>基于语音的情绪识别系统（灵犀声鉴）V1.0</h4><p>2025.05.08 登记 · 唯一著作权人</p><span class="registration-id">2025SR0744625</span></div></article>
+      </div>
+      <details class="books-disclosure">
+        <summary><span>书稿与学习材料 <small>3 部 · 均未正式出版</small></span><span class="disclosure-icon" aria-hidden="true">+</span></summary>
+        <div class="book-list">
+          <article><span>2026</span><div><h4>MATLAB实战：从脚本到可复现建模项目</h4><p>编者；院科协本科生自学读本，未出版。</p></div></article>
+          <article><span>2026.05</span><div><h4>和Codex一起学AI时代的软件工程</h4><p>作者；未出版书稿。</p></div></article>
+          <article><span>2026</span><div><h4>从本科数学到研究生应用数学：概念、结构、计算与工程应用的重新连接</h4><p>应用数学自学书稿，未出版。</p></div></article>
+        </div>
+      </details>
+    </section>
+
+    <section id="experience" class="experience section-space" aria-labelledby="experience-title">
+      <div class="section-shell">
+      <div class="section-heading">
+        <div><p class="eyebrow">04 / EXPERIENCE &amp; HONORS</p><h2 id="experience-title">经历与荣誉</h2></div>
       </div>
       <div class="experience-columns">
         <div class="journey">
           <h3 class="column-title">教育与交流 <span lang="en">EXPERIENCE</span></h3>
           <ol class="timeline">
-            <li><time datetime="2026-09">2026.09 — 至今</time><h4>数学与统计学院科学与技术协会主席</h4><a href="http://news.nuist.edu.cn/info/1006/131263.htm" target="_blank" rel="noopener noreferrer">南京信息工程大学 <span aria-hidden="true">↗</span><span class="sr-only">，在新标签页打开学校新闻</span></a></li>
+            <li><time datetime="2026-09">2026.09 — 至今</time><h4>数学与统计学院科学与技术协会主席</h4><a href="https://news.nuist.edu.cn/info/1006/131263.htm" target="_blank" rel="noopener noreferrer">南京信息工程大学 <span aria-hidden="true">↗</span><span class="sr-only">，在新标签页打开学校新闻</span></a></li>
+            <li><time datetime="2026-08">2026.08</time><h4>IEEE CCPQT 2026 受邀审稿人</h4><p>国际会议学术服务</p></li>
+            <li><time datetime="2025-09">2025.09 — 2026.09</time><h4>数学与统计学院科协科普宣传部部长</h4><p>南京信息工程大学 · 科普与学生科技活动</p></li>
             <li><time datetime="2025-08">2025.08</time><h4>空间太阳能电站专业委员会学术交流会</h4><p>太阳帆超级计算机系统设计 · 口头报告</p></li>
+            <li><time datetime="2025-06">2025.06 — 至今</time><h4>中国宇航学会学生会员</h4><p>学生会员资格</p></li>
             <li><time datetime="2024">2024 — 至今</time><h4>信息与计算科学 · 本科</h4><p>南京信息工程大学 · 数学与统计学院</p></li>
           </ol>
+          <details class="more-experience"><summary>其他校园与社会实践 <span aria-hidden="true">+</span></summary><div><p>2024—2025学年，担任信息与计算科学专业班级学习委员。</p><p>2025.02，作为团队成员参与“优秀学子母校行”社会实践，团队获校级先进团队。</p><p>2026年，受邀参与湖南卫视全球大学生创业节目《夺金2026》。</p><p>2026.09，参与新生先导课与学生组织宣讲，分享创新训练及数学建模竞赛经验。</p></div></details>
         </div>
         <div class="honors">
-          <h3 class="column-title">精选荣誉 <span lang="en">SELECTED HONORS</span></h3>
+          <h3 class="column-title">竞赛与入选 <span lang="en">HONORS &amp; SELECTIONS</span></h3>
           <ol class="honor-list">
-            <li><span class="honor-year">2026</span><div><h4>美国大学生数学建模竞赛（MCM）</h4><p>Honorable Mention <span>·</span> 团队获奖</p></div></li>
+            <li><span class="honor-year">2026</span><div><h4>美国大学生数学建模竞赛（MCM）</h4><p>Honorable Mention <span>·</span> 团队署名第1位</p></div></li>
             <li><span class="honor-year">2026</span><div><h4>“挑战杯”大学生创业计划竞赛校赛</h4><p>银奖 <span>·</span> 第一完成人</p></div></li>
-            <li><span class="honor-year">2025</span><div><h4>南京信息工程大学数学建模竞赛</h4><p>一等奖 <span>·</span> 队长</p></div></li>
+            <li><span class="honor-year">2025</span><div><h4>春晖中国留学人员创新创业优秀成果</h4><p>入选 <span>·</span> 团队成员署名第3位</p></div></li>
+            <li><span class="honor-year">2025</span><div><h4>南京市第十届青年大学生创业计划书大赛</h4><p>三等奖 <span>·</span> 太阳帆超级计算机，团队署名第1位</p></div></li>
+            <li><span class="honor-year">2025</span><div><h4>南京市第十届青年大学生创业计划书大赛</h4><p>优胜奖 <span>·</span> 稚护灵环，团队署名第3位</p></div></li>
+            <li><span class="honor-year">2025</span><div><h4>第二十七届中国机器人及人工智能大赛省级选拔赛</h4><p>新质生产力创新设计专项赛优秀奖 <span>·</span> 团队署名第2位</p></div></li>
+            <li><span class="honor-year">2025</span><div><h4>中国国际大学生创新大赛南京信息工程大学校内选拔赛</h4><p>金奖 <span>·</span> 锦绣前程，团队署名第7位</p></div></li>
+            <li><span class="honor-year">2025</span><div><h4>中国国际大学生创新大赛南京信息工程大学校内选拔赛</h4><p>铜奖 <span>·</span> 稚护灵环，团队署名第1位</p></div></li>
+            <li><span class="honor-year">2025</span><div><h4>南京信息工程大学第十九届数学建模竞赛</h4><p>一等奖 <span>·</span> 队长</p></div></li>
           </ol>
         </div>
       </div>
+      </div>
+    </section>
+
+    <section id="media" class="media section-shell section-space" aria-labelledby="media-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">05 / IN THE MEDIA</p><h2 id="media-title">媒体与校园报道</h2></div>
+        <p class="section-intro">《夺金2026》参与经历与光帆零碳超算项目，<br>以及校园科技活动的公开记录。</p>
+      </div>
+      <div class="media-list">
+        <a class="media-entry" href="https://www.chinanews.com.cn/cul/2026/04-19/10606511.shtml" target="_blank" rel="noopener noreferrer"><div class="media-meta"><span>中国新闻网</span><time datetime="2026-04">2026.04</time></div><h3>如何帮助创业者发现问题？《夺金2026》导演谈创作理念</h3><span class="media-arrow" aria-hidden="true">↗</span><span class="sr-only">，在新标签页打开</span></a>
+        <a class="media-entry" href="https://www.yzwb.net/news/wy/202604/t20260412_341469.html" target="_blank" rel="noopener noreferrer"><div class="media-meta"><span>扬子晚报 · 紫牛新闻</span><time datetime="2026-04">2026.04</time></div><h3>冲上云霄！《夺金2026》空天海洋与低空经济赛道高能开赛</h3><span class="media-arrow" aria-hidden="true">↗</span><span class="sr-only">，在新标签页打开</span></a>
+        <a class="media-entry" href="https://ent.ycwb.com/2026-04/13/content_54061399.htm" target="_blank" rel="noopener noreferrer"><div class="media-meta"><span>羊城晚报</span><time datetime="2026-04">2026.04</time></div><h3>全程高能！《夺金2026》第一赛段企业实景挑战赛收官之战播出</h3><span class="media-arrow" aria-hidden="true">↗</span><span class="sr-only">，在新标签页打开</span></a>
+        <a class="media-entry" href="https://news.nuist.edu.cn/info/1006/131263.htm" target="_blank" rel="noopener noreferrer"><div class="media-meta"><span>南京信息工程大学新闻网</span><time datetime="2026-09">2026.09</time></div><h3>数学与统计学院面向新生开展学生组织及课外实践宣讲活动</h3><span class="media-arrow" aria-hidden="true">↗</span><span class="sr-only">，在新标签页打开</span></a>
+      </div>
+      <details class="more-media">
+        <summary>更多公开报道与署名稿件 <span aria-hidden="true">+</span></summary>
+        <div class="secondary-media">
+          <a href="https://news.nuist.edu.cn/info/1006/130031.htm" target="_blank" rel="noopener noreferrer"><span>校新闻网 · 2026.04 · 本人署名稿件</span>数统院举办中国国际大学生创新大赛（2026）院赛项目评审会 <span aria-hidden="true">↗</span></a>
+          <a href="https://www.yangtse.com/news/wy/202604/t20260419_343802.html" target="_blank" rel="noopener noreferrer"><span>扬子晚报 · 2026.04</span>一档创业节目对大多数无创业意向的观众有何价值？《夺金2026》总导演这样答 <span aria-hidden="true">↗</span></a>
+          <a href="https://www.jinantimes.com.cn/news-200-5245271.html" target="_blank" rel="noopener noreferrer"><span>新黄河 · 2026.04</span>《夺金2026》走进中国传媒大学，是金子就要狠狠发光 <span aria-hidden="true">↗</span></a>
+          <a href="https://ent.ycwb.com/2026-04/19/content_54068567.htm" target="_blank" rel="noopener noreferrer"><span>羊城晚报 · 2026.04</span>全球大学生创业节目《夺金2026》宿舍亮灯赛高能开启 <span aria-hidden="true">↗</span></a>
+          <a href="https://xxsb.gz-cmc.com/pages/2026/04/13/ab6f7a8f668043c69857629b8907d9ff.html" target="_blank" rel="noopener noreferrer"><span>信息时报 · 2026.04</span>企业实景挑战赛迎来收官，《夺金2026》空天赛道看点十足 <span aria-hidden="true">↗</span></a>
+          <a href="https://www.dutenews.com/n/article/10577407" target="_blank" rel="noopener noreferrer"><span>深圳特区报 · 读特 · 2026.04</span>卫星推进、跨介质飞行，《夺金2026》这期太硬核 <span aria-hidden="true">↗</span></a>
+          <a href="https://hkcd.com/hkcdweb/content/2026/04/12/content_8749585.html" target="_blank" rel="noopener noreferrer"><span>香港商报网 · 2026.04</span>《夺金2026》空天海洋与低空经济赛道高能开赛 <span aria-hidden="true">↗</span></a>
+          <a href="https://www.hntv.tv/yc/article/1/2043253466530258946" target="_blank" rel="noopener noreferrer"><span>大象新闻 · 2026.04</span>《夺金2026》亮出硬核黑科技，5位创客竞逐夺金车票 <span aria-hidden="true">↗</span></a>
+          <a href="https://www.zhijiangrongmei.cn/content/15924375" target="_blank" rel="noopener noreferrer"><span>芷江新闻网 · 2026.02 · 转载</span>全球大学生创业节目《夺金2026》正式官宣定档3月1日 <span aria-hidden="true">↗</span></a>
+          <a href="https://www.hunantoday.cn/news/xhn/202602/31634420.html" target="_blank" rel="noopener noreferrer"><span>湖南日报 · 新湖南 · 2026.02</span>《夺金2026》3月1日开播！全球创业青年湖南论剑 <span aria-hidden="true">↗</span></a>
+          <a href="https://sxdsb.voc.com.cn/content/31615230" target="_blank" rel="noopener noreferrer"><span>三湘都市报 · 2026.02</span>《夺金2026》定档，聚焦人工智能领域青年创业 <span aria-hidden="true">↗</span></a>
+        </div>
+      </details>
     </section>
 
     <section id="contact" class="contact" aria-labelledby="contact-title">
       <div class="section-shell contact-inner">
-        <div><p class="eyebrow">04 / GET IN TOUCH</p><h2 id="contact-title">交流与合作</h2><p class="contact-description">欢迎围绕科学计算、图像分析与航天建模交流。</p></div>
+        <div><p class="eyebrow">06 / GET IN TOUCH</p><h2 id="contact-title">交流与合作</h2><p class="contact-description">欢迎围绕科学计算、图像分析与航天建模交流。</p></div>
         <div class="contact-links">
           <a href="https://github.com/Chinese-ZhaXi" target="_blank" rel="noopener noreferrer"><span><small>CODE &amp; PROJECTS</small>GitHub</span><span aria-hidden="true">↗</span><span class="sr-only">，在新标签页打开</span></a>
           <a href="https://orcid.org/0009-0005-3231-6346" target="_blank" rel="noopener noreferrer"><span><small>RESEARCH PROFILE</small>ORCID</span><span aria-hidden="true">↗</span><span class="sr-only">，在新标签页打开</span></a>

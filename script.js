@@ -26,7 +26,22 @@
   document.addEventListener('click', event => {
     if (!navigation.contains(event.target) && !toggle.contains(event.target)) closeMenu();
   });
-  window.matchMedia('(min-width: 561px)').addEventListener('change', closeMenu);
+  window.matchMedia('(min-width: 761px)').addEventListener('change', closeMenu);
+
+  const filters = [...document.querySelectorAll('[data-filter]')];
+  const papers = [...document.querySelectorAll('.publication[data-status]')];
+  const filterResult = document.querySelector('.filter-result');
+  filters.forEach(button => button.addEventListener('click', () => {
+    const status = button.dataset.filter;
+    filters.forEach(filter => filter.setAttribute('aria-pressed', String(filter === button)));
+    let visibleCount = 0;
+    papers.forEach(paper => {
+      const visible = status === 'all' || paper.dataset.status === status;
+      paper.hidden = !visible;
+      if (visible) visibleCount += 1;
+    });
+    filterResult.textContent = `${button.textContent}：显示 ${visibleCount} 项。`;
+  }));
 
   if ('IntersectionObserver' in window) {
     const observer = new IntersectionObserver(entries => {
