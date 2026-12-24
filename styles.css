@@ -382,25 +382,20 @@ body:has(dialog[open]) { overflow:hidden }
 @media print { .change-order { display:none } }
 
 
-/* Local CJK subsets. License and copyright notices in OFL.txt and in each font. */
+/* Prefer installed STZhongsong. Only the open fallback is served by the site. */
 @font-face {
   font-family:"Noto Serif SC Web";
-  font-weight:700;
+  font-weight:500 700;
   font-display:swap;
-  src:url(noto-serif-sc.woff2) format("woff2");
-  unicode-range:U+2E80-9FFF,U+F900-FFEF;
-}
-@font-face {
-  font-family:"Noto Sans SC Web";
-  font-weight:100 900;
-  font-display:swap;
-  src:url(noto-sans-sc.woff2) format("woff2");
+  src:url(noto-serif-sc.woff2?v=2) format("woff2");
   unicode-range:U+2E80-9FFF,U+F900-FFEF;
 }
 html[lang=zh-CN] {
-  --sans:"Segoe UI","Noto Sans SC Web","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
-  --body:"Times New Roman",Times,"Liberation Serif","Nimbus Roman","Noto Sans SC Web","Noto Sans SC","PingFang SC","Microsoft YaHei",serif;
-  --display:Georgia,"Times New Roman","Noto Serif SC Web","Noto Serif SC","Songti SC","STSong",SimSun,serif;
+  --zh:"STZhongsong","华文中宋","Noto Serif SC Web","Noto Serif SC","Songti SC","STSong",serif;
+  --sans:"Segoe UI",var(--zh);
+  --body:"Times New Roman",Times,"Liberation Serif","Nimbus Roman",var(--zh);
+  --display:Georgia,"Times New Roman",var(--zh);
+  --serif:var(--display);
 }
 html[lang=zh-CN] :is(.brand span,h1,h2,h3:lang(zh-CN),#search-label) {
   font-family:var(--display);
