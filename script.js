@@ -13,7 +13,6 @@
   const input = one('#query');
   const list = one('#results');
   const closeMenu = () => menu.setAttribute('aria-expanded', 'false');
-  const filters = all('[data-filter]');
   const sections = links.map(a => document.getElementById(a.hash.slice(1)));
   const currentTarget = () => document.getElementById(location.hash.slice(1));
   const baseTitle = el => el?.firstChild?.textContent?.trim() || '';
@@ -31,51 +30,10 @@
   });
   window.matchMedia('(min-width:801px)').addEventListener('change', closeMenu);
 
-  function showGroup(id) {
-    for (const button of filters) {
-      const selected = id === button.dataset.filter;
-      button.setAttribute('aria-pressed',String(selected));
-      document.getElementById(button.dataset.filter).hidden = !selected;
-    }
-  }
-  function reveal(target) {
-    if (!target) return;
-    if (target.closest('#manuscripts')) showGroup('manuscripts');
-    if (target.closest('#articles') || target.id === 'publications') showGroup('articles');
-    const fold = target.closest('.fold');
-    if (fold) fold.open = true;
-  }
-  function pointTo(target) {
-    const pos = target.matches('#articles,#manuscripts') ? one('#publications') : target;
-    pos.scrollIntoView({block:'start'});
-  }
   function reflectLocation() {
     const target = currentTarget();
-    reveal(target);
-    if (target?.matches('#articles,#manuscripts,#docking,#hcunet')) pointTo(target);
     language.setAttribute('href', alternate + (target ? location.hash : ''));
     markPosition();
-  }
-  filters.forEach(button => button.addEventListener('click', () => {
-    const id = button.dataset.filter;
-    showGroup(id);
-    history.replaceState(null, '', '#' + id);
-    language.setAttribute('href',alternate + '#' + id);
-    if (one('#publications').getBoundingClientRect().top < navHeight()) pointTo(one('#publications'));
-  }));
-  for (const anchor of all('a[href^="#"]')) {
-    anchor.addEventListener('click', event => {
-      if (event.metaKey || event.ctrlKey || event.shiftKey) return;
-      const target = document.getElementById(anchor.hash.slice(1));
-      if (!target) return;
-      reveal(target);
-      if (anchor.hash === location.hash || target.id === 'manuscripts') {
-        event.preventDefault();
-        if (anchor.hash !== location.hash) history.pushState(null,'',anchor.hash);
-        pointTo(target);
-        language.setAttribute('href',alternate + anchor.hash);
-      }
-    });
   }
   function markPosition() {
     let selected = 0;
@@ -100,34 +58,28 @@
   window.addEventListener('scroll',onScroll,{passive:true});
   window.addEventListener('resize',onScroll);
   window.addEventListener('hashchange', reflectLocation);
-  showGroup('articles');
   reflectLocation();
 
   for (const button of all('button.copy')) {
     const label = one('span',button);
     const original = label.textContent;
     button.addEventListener('click', async () => {
-      const pre = button.previousElementSibling;
+      const citation = button.dataset.citation;
       label.setAttribute('aria-live','polite');
       try {
-        await navigator.clipboard.writeText(pre.textContent);
+        await navigator.clipboard.writeText(citation);
         label.textContent = msg('已复制','Copied');
       } catch {
-        const range = document.createRange();
-        range.selectNodeContents(pre);
-        const selection = getSelection();
-        selection.removeAllRanges();
-        selection.addRange(range);
-        label.textContent = msg('已选中，请手动复制','Selected — copy manually');
+        window.prompt(msg('请复制以下 BibTeX 引用','Copy the BibTeX citation below'),citation);
       }
       setTimeout(() => { label.textContent = original; },2400);
     });
   }
 
-  const normalize = s => s.normalize('NFKC').toLowerCase().replace(/[\s‐‑–—-]/g,'');
+  const normalize = s => s.normalize('NFKC').replace(/[–—−]/g,'-').toLowerCase().replace(/[\s‐‑–—-]/g,'');
   const entries = all('[data-search], .who').map(el => {
     const section = el.closest('section,aside');
-    const group = baseTitle(one('h2',section)) || msg('个人信息','Profile');
+    const group = baseTitle(one('.subhead',el.closest('.group') || el) || one('h2',section)) || msg('个人信息','Profile');
     const text = el.textContent.replace(/\s+/g,' ').trim();
     const title = one('h3',el)?.textContent || one('h1',el)?.textContent || one('a',el)?.textContent ||
       one('p',el)?.textContent || one('div',el)?.innerText || text;
@@ -148,7 +100,6 @@
       button.append(label, title.length > 115 ? title.slice(0,114) + '…' : title);
       button.addEventListener('click', () => {
         dialog.close();
-        reveal(el);
         const ref = el.closest('[id]');
         if (ref) {
           history.replaceState(null,'','#' + ref.id);

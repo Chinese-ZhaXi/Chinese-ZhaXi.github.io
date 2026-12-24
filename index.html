@@ -16,8 +16,8 @@
   <link rel="alternate" hreflang="zh-CN" href="https://chinese-zhaxi.github.io/">
   <link rel="alternate" hreflang="en" href="https://chinese-zhaxi.github.io/en.html">
   <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
-  <link rel="stylesheet" href="styles.css?v=2">
-  <script src="script.js?v=2" defer></script>
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script src="script.js?v=3" defer></script>
 </head>
 <body id="home">
   <a class="skip" href="#main">跳至正文</a>
@@ -85,61 +85,156 @@
     <section class="panel block" id="publications">
       <div class="head">
         <h2>学术论文 <small lang="en">Publications</small></h2>
-        <div class="filters" role="group" aria-label="论文分类">
-          <button data-filter="articles" aria-pressed="true">期刊论文</button>
-          <button data-filter="manuscripts" aria-pressed="false">研究手稿</button>
-        </div>
+        <span class="total">共 13 项</span>
       </div>
-      <div id="articles">
-        <article id="docking" class="paper" data-search>
-          <time datetime="2026-09">2026.09</time>
+      <div class="contents" role="group" aria-label="跳转至论文类别">
+        <a href="#articles">已发表 <b>2</b></a>
+        <a href="#conditional">预录用 <b>1</b></a>
+        <a href="#conference">会议论文与报告 <b>2</b></a>
+        <a href="#manuscripts">研究手稿 <b>7</b></a>
+        <a href="#theses">本科论文 <b>1</b></a>
+      </div>
+      <div class="group" id="articles"><h3 class="subhead">已发表期刊论文</h3>
+        <article class="paper" id="docking" data-search>
+          <div class="stamp"><time datetime="2026-09">2026.09</time></div>
           <div>
-            <h3 lang="en"><a href="https://doi.org/10.1007/s42423-026-00238-1" target="_blank" rel="noopener noreferrer">Monocular Visual Measurement of a Docking-Interface Marker for CubeSat Approach to a Solar-Sail Platform<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></h3>
-            <p class="authors" lang="en">Hongyi Xie, <strong>Zha Xi</strong>, Tongyuan Liu, Fuqiang Duan</p>
-            <p class="venue" lang="en"><i>Advances in Astronautics</i> · 2026</p>
-            <div class="actions">
-              <a href="https://doi.org/10.1007/s42423-026-00238-1" target="_blank" rel="noopener noreferrer">DOI</a>
-              <details name="paper-docking"><summary>研究简介</summary><p>立方星接近太阳帆平台时，怎样用单台相机估计距离？这项工作从图像中分割环形对接标志，利用它在图像中的尺度估计相对距离，并在模拟退化图像中评估误差。</p></details>
-              <details name="paper-docking"><summary>BibTeX</summary><div class="bib"><pre>@article{Xie2026Docking,
-  title = {Monocular Visual Measurement of a Docking-Interface Marker for {CubeSat} Approach to a Solar-Sail Platform},
-  author = {Hongyi Xie and Zha Xi and Tongyuan Liu and Fuqiang Duan},
-  journal = {Advances in Astronautics},
-  year = {2026},
-  doi = {10.1007/s42423-026-00238-1}
-}</pre><button class="copy"><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16a2 2 0 0 1-1-2V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 1"/></svg><span>复制</span></button></div></details>
-            </div>
+            <h3 lang="en"><a href="https://doi.org/10.1007/s42423-026-00238-1" target="_blank" rel="noopener noreferrer">Monocular Visual Measurement of a Docking-Interface Marker for CubeSat Approach to a Solar-Sail Platform</a></h3>
+            <p class="authors">Hongyi Xie, <strong>Zha Xi</strong>, Tongyuan Liu, Fuqiang Duan</p><p class="venue"><i>Advances in Astronautics</i> · 2026</p>
+            <p class="description">从单目图像中分割太阳帆平台的环形对接标志，根据标志的成像尺寸估计立方星与平台的距离，并在模拟退化图像中检验测距误差。</p>
+            <div class="actions"><a href="https://doi.org/10.1007/s42423-026-00238-1" target="_blank" rel="noopener noreferrer">DOI 10.1007/s42423-026-00238-1<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><button type="button" class="copy" data-citation="@article{Xie2026Docking,
+&#10;  title = {Monocular Visual Measurement of a Docking-Interface Marker for {CubeSat} Approach to a Solar-Sail Platform},
+&#10;  author = {Hongyi Xie and Zha Xi and Tongyuan Liu and Fuqiang Duan},
+&#10;  journal = {Advances in Astronautics},
+&#10;  year = {2026},
+&#10;  doi = {10.1007/s42423-026-00238-1}
+&#10;}"><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16a2 2 0 0 1-1-2V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 1"/></svg><span>复制 BibTeX</span></button></div>
           </div>
         </article>
-        <article id="hcunet" class="paper" data-search>
-          <time datetime="2026-07">2026.07</time>
+        <article class="paper" id="hcunet" data-search>
+          <div class="stamp"><time datetime="2026-07">2026.07</time></div>
           <div>
-            <h3 lang="en"><a href="https://doi.org/10.3390/electronics15143226" target="_blank" rel="noopener noreferrer">HCUNet: Hierarchical Consistency-Based Uncertainty Quantification Network for UAV Fault Diagnosis<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></h3>
-            <p class="authors" lang="en">Ruiqi Rao, Feng Jiang, <strong>Xi Zha</strong></p>
-            <p class="venue" lang="en"><i>Electronics</i> 15(14), 3226 · 2026</p>
-            <div class="actions">
-              <a href="https://doi.org/10.3390/electronics15143226" target="_blank" rel="noopener noreferrer">DOI</a>
-              <details name="paper-hcunet"><summary>研究简介</summary><p>无人机故障诊断需要同时给出故障类别和判断的可信度。HCUNet 利用不同层级的预测结果之间的一致性估计不确定性，并在 ALFA 飞行数据上评估分类与置信度校准。</p></details>
-              <details name="paper-hcunet"><summary>BibTeX</summary><div class="bib"><pre>@article{Rao2026Hcunet,
-  title = {{HCUNet}: Hierarchical Consistency-Based Uncertainty Quantification Network for {UAV} Fault Diagnosis},
-  author = {Ruiqi Rao and Feng Jiang and Xi Zha},
-  journal = {Electronics},
-  year = {2026},
-  volume = {15},
-  number = {14},
-  pages = {3226},
-  doi = {10.3390/electronics15143226}
-}</pre><button class="copy"><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16a2 2 0 0 1-1-2V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 1"/></svg><span>复制</span></button></div></details>
-            </div>
+            <h3 lang="en"><a href="https://doi.org/10.3390/electronics15143226" target="_blank" rel="noopener noreferrer">HCUNet: Hierarchical Consistency-Based Uncertainty Quantification Network for UAV Fault Diagnosis</a></h3>
+            <p class="authors">Ruiqi Rao, Feng Jiang, <strong>Xi Zha</strong></p><p class="venue"><i>Electronics</i> 15(14), 3226 · 2026</p>
+            <p class="description">利用不同层级的预测结果估计无人机故障诊断的不确定性，在 ALFA 飞行数据上评估故障分类和置信度校准。</p>
+            <div class="actions"><a href="https://doi.org/10.3390/electronics15143226" target="_blank" rel="noopener noreferrer">DOI 10.3390/electronics15143226<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><button type="button" class="copy" data-citation="@article{Rao2026Hcunet,
+&#10;  title = {{HCUNet}: Hierarchical Consistency-Based Uncertainty Quantification Network for {UAV} Fault Diagnosis},
+&#10;  author = {Ruiqi Rao and Feng Jiang and Xi Zha},
+&#10;  journal = {Electronics},
+&#10;  year = {2026},
+&#10;  volume = {15},
+&#10;  number = {14},
+&#10;  pages = {3226},
+&#10;  doi = {10.3390/electronics15143226}
+&#10;}"><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16a2 2 0 0 1-1-2V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 1"/></svg><span>复制 BibTeX</span></button></div>
           </div>
         </article>
       </div>
-      <div id="manuscripts">
-        <h3 class="fallback">研究手稿</h3>
-        <article class="ms" data-search><h3>Novel Unsupervised Clustering Method Based on Interface Evolution</h3><p><strong>Xi Zha</strong>, Xiaoyu Liu, Jian Wang · <a href="https://faculty.nuist.edu.cn/JianWang/zh_CN/more/119265/jsjjgd/index.htm" target="_blank" rel="noopener noreferrer">合作研究目录<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></p></article>
-        <article class="ms" data-search><h3>Reaction–Diffusion Image Segmentation Method Based on the Overdamped-Limit Sine-Gordon Model</h3><p><strong>Xi Zha</strong>, Jian Wang · <a href="https://faculty.nuist.edu.cn/JianWang/zh_CN/more/119265/jsjjgd/index.htm" target="_blank" rel="noopener noreferrer">合作研究目录<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></p></article>
-        <article class="ms" data-search><h3>Finite-scale identifiability and feasibility-boundary calibration for point-driven phase-field interface reconstruction</h3><p>由离散点重建相场界面，研究保真权重的可行范围。</p></article>
-        <article class="ms" data-search><h3>Exact fixed-time peak error of Strang splitting for a cusp Allen–Cahn equation</h3><p>研究尖点非线性对 Strang 分裂误差的影响。</p></article>
-        <article class="ms" data-search><h3>基于 CFD 的船舶动力响应预测方法研究</h3><p>《中国水运》预录用 · 第二作者</p></article>
+      <div class="group" id="conditional"><h3 class="subhead">预录用稿件</h3>
+        <article class="paper" id="ship" data-search>
+          <div class="stamp"><time datetime="2026">2026</time></div>
+          <div>
+            <h3 lang="zh-CN">基于 CFD 的船舶动力响应预测方法研究</h3>
+            <p class="authors">白洋、<strong>查曦</strong>、刘欣雨、段明涛、殷泽龙</p><p class="venue">《中国水运》 · 条件性预录用</p>
+            <p class="description">综述计算流体力学在船舶动力响应预测中的应用，讨论数值离散、自由表面、流固耦合、湍流建模和结果验证。</p>
+            <p class="previous">原稿题名《基于 CFD 的船舶动力响应预测方法综述》。</p>
+          </div>
+        </article>
+      </div>
+      <div class="group" id="conference"><h3 class="subhead">会议论文与报告</h3>
+        <article class="paper" id="sail-reliability" data-search>
+          <div class="stamp"><time datetime="2026-11">2026.11</time><span>会议报告</span></div>
+          <div>
+            <h3 lang="en">Parametric analysis of thermal–attitude coupling and conditional thermal reliability in solar-sail computing modules</h3>
+            <p class="translation" lang="zh-CN">太阳帆算力模块热–姿耦合与条件热可靠度的参数化分析</p><p class="authors"><strong>Xi Zha</strong>, Hongyi Xie, Fuqiang Duan</p><p class="venue">2026 学生微纳卫星技术国际论坛 · 口头报告</p>
+            <p class="description">通过热网络和姿态反馈模型，比较不同散热布局下计算模块的峰值温度和超温风险。结果来自数值仿真。</p>
+
+          </div>
+        </article>
+        <article class="paper" id="l1" data-search>
+          <div class="stamp"><time datetime="2025-08">2025.08</time><span>会议论文</span></div>
+          <div>
+            <h3 lang="zh-CN">考虑太阳光压的日–地 L1 点太阳帆超级计算机系统设计</h3>
+            <p class="translation" lang="en">Design of a Sun-Pressure-Based Sun-Earth-L1 Point Solar Sail Supercomputer System</p><p class="authors"><strong>查曦</strong>、谢弘毅、陈子杰、段富强</p><p class="venue">中国宇航学会空间太阳能电站专业委员会 2025 年学术交流会 · 口头报告</p>
+            <p class="description">提出日地 L1 点附近的太阳帆计算平台方案，分析太阳光压对系统设计的影响，并通过有限元仿真考察预应力与帆面一阶固有频率的关系。</p>
+
+          </div>
+        </article>
+      </div>
+      <div class="group" id="manuscripts"><h3 class="subhead">研究手稿</h3>
+        <article class="paper" id="wrapped-phase" data-search>
+          <div class="stamp"><time datetime="2026">2026</time></div>
+          <div>
+            <h3 lang="en">Probe Design for Threshold Segmentation from Wrapped Phase with One Round of Feedback</h3>
+            <p class="translation" lang="zh-CN">一次反馈下包裹相位阈值分割的补测设计</p><p class="authors">研究参与者 · 查曦</p>
+            <p class="description">相机只记录包裹相位时，如何选择少量绝对高度测点来判定目标是否超过阈值？这项研究根据首轮读数安排补测，并用存档观测数据回放比较选点策略。</p>
+
+          </div>
+        </article>
+        <article class="paper" id="clustering" data-search>
+          <div class="stamp"><time datetime="2026">2026</time></div>
+          <div>
+            <h3 lang="en">Novel Unsupervised Clustering Method Based on Interface Evolution</h3>
+            <p class="translation" lang="zh-CN">基于 Allen–Cahn 方程的新型无监督聚类算法</p><p class="authors"><strong>Xi Zha</strong>, Xiaoyu Liu, Jian Wang</p>
+            <p class="description">将离散数据映射到规则网格，利用 Allen–Cahn 方程演化相场界面，识别具有复杂形状的点簇。</p>
+            <div class="actions"><a href="https://faculty.nuist.edu.cn/JianWang/zh_CN/more/119265/jsjjgd/index.htm" target="_blank" rel="noopener noreferrer">王剑老师的论文目录<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
+          </div>
+        </article>
+        <article class="paper" id="sine-gordon" data-search>
+          <div class="stamp"><time datetime="2026">2026</time></div>
+          <div>
+            <h3 lang="en">Reaction–Diffusion Image Segmentation Based on the Overdamped Limit of the Sine–Gordon Model</h3>
+            <p class="translation" lang="zh-CN">基于过阻尼极限 Sine–Gordon 模型的反应–扩散图像分割方法</p><p class="authors"><strong>Xi Zha</strong>, Jian Wang</p>
+            <p class="description">从过阻尼极限下的 Sine–Gordon 模型构造双场反应扩散方程，用有限差分方法追踪图像中目标与背景的分界。</p>
+            <p class="previous">早期题名为 <i lang="en">Reaction–Diffusion Image Segmentation Method Based on the Overdamped-Limit Sine-Gordon Model</i>.</p><div class="actions"><a href="https://faculty.nuist.edu.cn/JianWang/zh_CN/more/119265/jsjjgd/index.htm" target="_blank" rel="noopener noreferrer">王剑老师的论文目录<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
+          </div>
+        </article>
+        <article class="paper" id="orbit-attitude" data-search>
+          <div class="stamp"><time datetime="2026">2026</time><span>综述</span></div>
+          <div>
+            <h3 lang="en">A review of orbit–attitude coupling in spacecraft dynamics and control</h3>
+            <p class="translation" lang="zh-CN">航天器姿轨耦合动力学与控制综述</p><p class="authors">Hongyi Xie, <strong>Xi Zha</strong>, Fuqiang Duan, Franco Bernelli-Zazzera</p>
+            <p class="description">梳理航天器轨道运动与姿态运动相互作用的建模和控制方法，讨论帆面热变形如何影响太阳光压力矩。</p>
+
+          </div>
+        </article>
+        <article class="paper" id="actuator" data-search>
+          <div class="stamp"><time datetime="2026">2026</time></div>
+          <div>
+            <h3 lang="zh-CN">不确定性分离的无人机执行器故障诊断：保形假设集与回退判据</h3>
+            <p class="authors">研究参与者 · 查曦</p>
+            <p class="description">当候选故障类别不唯一，或模型的认知不确定性超过校准阈值时，诊断系统触发回退。研究在不同航次上评估告警，并单独分析正常飞行中的误报。</p>
+
+          </div>
+        </article>
+        <article class="paper" id="strang" data-search>
+          <div class="stamp"><time datetime="2026">2026</time></div>
+          <div>
+            <h3 lang="en">Exact fixed-time peak error of Strang splitting for a cusp Allen–Cahn equation</h3>
+            <p class="authors"><strong>Xi Zha</strong>, Ruiqi Rao<span class="role">第一作者兼通讯作者</span></p>
+            <p class="description">针对一维尖点 Allen–Cahn 方程的一支奇对称解，推导 Strang 分裂在固定终止时刻的峰值误差，并分析界面附近的一阶收敛现象。</p>
+            <p class="previous">早期题名为 <i lang="en">Interface-localized order collapse and a regularization threshold in Strang splitting of double-well phase-field models</i>.</p>
+          </div>
+        </article>
+        <article class="paper" id="reconstruction" data-search>
+          <div class="stamp"><time datetime="2026">2026</time></div>
+          <div>
+            <h3 lang="en">Finite-scale identifiability and feasibility-boundary calibration for point-driven phase-field interface reconstruction</h3>
+            <p class="translation" lang="zh-CN">有限尺度相场界面重建中保真项权重的可行域约束与标定协议</p><p class="authors"><strong>Xi Zha</strong>, Ruiqi Rao<span class="role">第一作者兼通讯作者</span></p>
+            <p class="description">研究用离散点重建界面时如何选择保真项权重。通过不同随机初值下的重建实验，估计满足几何约束的权重范围。</p>
+
+          </div>
+        </article>
+      </div>
+      <div class="group" id="theses"><h3 class="subhead">本科毕业论文</h3>
+        <article class="paper" id="thesis" data-search>
+          <div class="stamp"><time datetime="2026">2026</time></div>
+          <div>
+            <h3 lang="zh-CN">太阳帆薄膜热参数反演与可辨识性分析</h3>
+            <p class="translation" lang="en">Thermal Parameter Estimation and Identifiability Analysis for a Solar Sail Membrane</p><p class="authors"><strong>查曦</strong></p><p class="venue">南京信息工程大学 · 本科毕业论文初稿</p>
+            <p class="description">以模拟温度场为观测数据，研究哪些薄膜热参数可以从温度变化中辨识，以及测量噪声如何影响反演精度。</p>
+
+          </div>
+        </article>
       </div>
     </section>
     <section class="panel block" id="projects">
@@ -152,58 +247,72 @@
         <div class="stamp">2025 <span>参与</span></div>
         <div><h3>基于双参微物理方案的雷达反射率因子 EnKF 直接同化在台风预报中的应用研究</h3><p>负责多源观测数据的清洗与质量控制，为集合卡尔曼滤波（EnKF）直接同化雷达反射率提供标准化输入。</p></div>
       </article>
-      <details class="fold" id="patents">
-        <summary>发明专利与软件著作权</summary>
+      <div class="group" id="patents">
+        <h3 class="subhead">发明专利与软件著作权</h3>
         <ul class="lines">
-          <li data-search><span>授权发明专利</span><div><a href="https://patents.google.com/patent/CN120994043B/zh" target="_blank" rel="noopener noreferrer">一种基于深度学习的服务器集群能耗优化调整方法和系统<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>CN120994043B · 2025.12.23 · 第三发明人</small></div></li>
-          <li data-search><span>软件著作权</span><div>面向空间环境的科学计算容错与自愈中间件系统 V1.0<small>2026SR0569756 · 2026.04.17</small></div></li>
-          <li data-search><span>软件著作权</span><div>刺绣数字化识别保存系统（智绣云鉴） V1.0<small>2025SR1700403 · 2025.09.04</small></div></li>
-          <li data-search><span>软件著作权</span><div>基于语音的情绪识别系统（灵犀声鉴） V1.0<small>2025SR0744625 · 2025.05.08</small></div></li>
+          <li data-search><span>授权发明专利</span><div><a href="https://patents.google.com/patent/CN120994043B/zh" target="_blank" rel="noopener noreferrer">一种基于深度学习的服务器集群能耗优化调整方法和系统<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>CN120994043B · 2025.12.23 · 第三发明人，专利权人南京信息工程大学</small></div></li>
+          <li data-search><span>软件著作权</span><div>面向空间环境的科学计算容错与自愈中间件系统 V1.0<small>2026SR0569756 · 2026.04.17 · 共同著作权人，署名第二</small></div></li>
+          <li data-search><span>软件著作权</span><div>刺绣数字化识别保存系统（智绣云鉴） V1.0<small>2025SR1700403 · 2025.09.04 · 共同著作权人，署名第一</small></div></li>
+          <li data-search><span>软件著作权</span><div>基于语音的情绪识别系统（灵犀声鉴） V1.0<small>2025SR0744625 · 2025.05.08 · 唯一著作权人</small></div></li>
         </ul>
-      </details>
-      <details class="fold">
-        <summary>创新实践与自学读本</summary>
+      </div>
+      <div class="group" id="projects-extra">
+        <h3 class="subhead">创新实践</h3>
         <ul class="lines">
           <li data-search><span>2025</span><div>光帆零碳超算 · 负责人<small>面向空间计算的太阳帆平台概念设计。</small></div></li>
           <li data-search><span>2025</span><div>稚护灵环 · 负责人<small>面向儿童分离焦虑场景的智能手环项目，入驻南京信息工程大学大学生创业园。</small></div></li>
-          <li data-search><span>2026</span><div>自学读本及书稿（未出版）<small>《MATLAB 实战：从脚本到可复现建模项目》<br>《和 Codex 一起学 AI 时代的软件工程》<br>《从本科数学到研究生应用数学：概念、结构、计算与工程应用的重新连接》</small></div></li>
         </ul>
-      </details>
+      </div>
+      <div class="group" id="books">
+        <h3 class="subhead">书稿与自学读本（未出版）</h3>
+        <ul class="lines">
+          <li data-search><span>2026</span><div>《MATLAB 实战：从脚本到可复现建模项目》</div></li>
+          <li data-search><span>2026</span><div>《和 Codex 一起学 AI 时代的软件工程》</div></li>
+          <li data-search><span>2026</span><div>《从本科数学到研究生应用数学：概念、结构、计算与工程应用的重新连接》</div></li>
+        </ul>
+      </div>
     </section>
     <section class="panel block" id="talks">
       <h2>学术交流 <small lang="en">Talks &amp; Service</small></h2>
-      <article class="record" data-search><time datetime="2026-11">2026.11</time><div><h3>太阳帆算力模块热–姿耦合与条件热可靠度的参数化分析</h3><p>2026 学生微纳卫星技术国际论坛 · 口头报告</p></div></article>
-      <article class="record" data-search><time datetime="2025-08">2025.08</time><div><h3>考虑太阳光压的日–地 L1 点太阳帆超级计算机系统设计</h3><p>中国宇航学会空间太阳能电站专业委员会 2025 年学术交流会 · 口头报告</p></div></article>
-      <details class="fold" id="service">
-        <summary>学术服务与校园经历</summary>
+      <article class="record" data-search><time datetime="2026-11">2026.11</time><div><h3>2026 学生微纳卫星技术国际论坛</h3><p><a href="#sail-reliability">口头报告 · 太阳帆算力模块的热–姿态耦合与热可靠度 <svg aria-hidden="true" class="icon forward" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></p></div></article>
+      <article class="record" data-search><time datetime="2025-08">2025.08</time><div><h3>中国宇航学会空间太阳能电站专业委员会 2025 年学术交流会</h3><p><a href="#l1">口头报告 · 日地 L1 点太阳帆超级计算机系统设计 <svg aria-hidden="true" class="icon forward" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></p></div></article>
+      <div class="group" id="service">
+        <h3 class="subhead">学术服务与校园经历</h3>
         <ul class="lines">
           <li data-search><span>2026.09</span><div><a href="https://news.nuist.edu.cn/info/1006/131263.htm" target="_blank" rel="noopener noreferrer">南京信息工程大学数学与统计学院科协主席<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div></li>
           <li data-search><span>2026.08</span><div>IEEE CCPQT 2026 受邀审稿人</div></li>
+          <li data-search><span>2026.04</span><div>参加湖南卫视《夺金2026》，介绍光帆零碳超算项目。</div></li>
           <li data-search><span>2025.09</span><div>数学与统计学院科协科普宣传部部长</div></li>
           <li data-search><span>2025.06</span><div>中国宇航学会学生会员</div></li>
+          <li data-search><span>2025.02</span><div>参加“优秀学子母校行”社会实践，团队获校级先进团队。</div></li>
+          <li data-search><span>2024–2025</span><div>信息与计算科学专业班级学习委员</div></li>
         </ul>
-      </details>
+      </div>
     </section>
     <section class="panel block" id="experience">
       <h2>荣誉奖励 <small lang="en">Honors &amp; Awards</small></h2>
       <ul class="lines honors">
         <li data-search><span>2026</span><div>美国大学生数学建模竞赛（MCM）</div><b>Honorable Mention</b></li>
         <li data-search><span>2026</span><div>“挑战杯”大学生创业计划竞赛校赛</div><b>银奖</b></li>
-        <li data-search><span>2025</span><div>中国国际大学生创新大赛校内选拔赛</div><b>金奖、铜奖</b></li>
+        <li data-search><span>2025</span><div>中国国际大学生创新大赛校内选拔赛 · 锦绣前程</div><b>金奖</b></li>
+        <li data-search><span>2025</span><div>中国国际大学生创新大赛校内选拔赛 · 稚护灵环</div><b>铜奖</b></li>
         <li data-search><span>2025</span><div>南京信息工程大学第十九届数学建模竞赛</div><b>一等奖</b></li>
-      </ul><details class="fold"><summary>更多获奖经历</summary><ul class="lines honors">
         <li data-search><span>2025</span><div>春晖中国留学人员创新创业优秀成果</div><b>团队入选</b></li>
-        <li data-search><span>2025</span><div>南京市第十届青年大学生创业计划书大赛</div><b>三等奖、优胜奖</b></li>
-        <li data-search><span>2025</span><div>第二十七届中国机器人及人工智能大赛省级选拔赛</div><b>优秀奖</b></li>
-      </ul></details>
+        <li data-search><span>2025</span><div>南京市第十届青年大学生创业计划书大赛 · 太阳帆超级计算机</div><b>三等奖</b></li>
+        <li data-search><span>2025</span><div>南京市第十届青年大学生创业计划书大赛 · 稚护灵环</div><b>优胜奖</b></li>
+        <li data-search><span>2025</span><div>第二十七届中国机器人及人工智能大赛省级选拔赛 · 新质生产力创新设计专项赛</div><b>优秀奖</b></li>
+      </ul>
     </section>
     <section class="panel block" id="media">
       <h2>媒体与校园报道 <small lang="en">Media &amp; Campus News</small></h2>
       <ul class="lines media">
         <li data-search><span>2026.09</span><div><a href="https://news.nuist.edu.cn/info/1006/131263.htm" target="_blank" rel="noopener noreferrer">数学与统计学院面向新生开展学生组织及课外实践宣讲活动<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>南信大新闻网</small></div></li>
         <li data-search><span>2026.04</span><div><a href="https://news.nuist.edu.cn/info/1006/130031.htm" target="_blank" rel="noopener noreferrer">数统院举办中国国际大学生创新大赛（2026）院赛项目评审会<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>南信大新闻网 · 署名稿</small></div></li>
+        <li data-search><span>2026.04</span><div><a href="https://www.yangtse.com/news/wy/202604/t20260419_343802.html" target="_blank" rel="noopener noreferrer">一档创业节目对大多数无创业意向的观众有何价值？《夺金2026》总导演这样答<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>扬子晚报</small></div></li>
         <li data-search><span>2026.04</span><div><a href="https://www.yangtse.com/news/wy/202604/t20260412_341469.html" target="_blank" rel="noopener noreferrer">《夺金2026》空天海洋与低空经济赛道高能开赛<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>扬子晚报</small></div></li>
+        <li data-search><span>2026.04</span><div><a href="https://www.dutenews.com/n/article/10577407" target="_blank" rel="noopener noreferrer">卫星推进、跨介质飞行……《夺金2026》这期太硬核！最后 3 个晋级名额谁能拿下？<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>深圳特区报 · 读特</small></div></li>
         <li data-search><span>2026.04</span><div><a href="https://www.chinanews.com.cn/cul/2026/04-19/10606511.shtml" target="_blank" rel="noopener noreferrer">如何帮助创业者发现问题？《夺金2026》导演谈创作理念<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>中国新闻网</small></div></li>
+        <li data-search><span>2025.06</span><div><a href="https://news.nuist.edu.cn/info/1006/126707.htm" target="_blank" rel="noopener noreferrer">数统院在 2024–2025 学年学生创新创业工作中再创佳绩<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>南信大新闻网 · 署名稿</small></div></li>
       </ul>
     </section>
   </main>
