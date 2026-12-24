@@ -103,7 +103,7 @@ html[lang=en] .who p a:first-child { font-size:15px }
 .interest:hover h3 { color:var(--blue) }
 .interest h3 { font-size:16.5px; line-height:1.5; color:#1b385b; font-weight:600 }
 .interest p { font-size:14px; line-height:1.75; margin-top:7px; color:var(--muted); text-wrap:balance }
-.intro p,.record p,.paper h3 { text-wrap:pretty }
+.intro p,.record p { text-wrap:pretty }
 
 html[lang=en] .intro p { text-align:left; line-height:1.63; letter-spacing:0 }
 html[lang=en] .news li { font-size:14px; line-height:1.5 }
@@ -150,7 +150,7 @@ html[lang=en] .interest h3 { font-size:17px }
 .record time,.stamp,.paper time,.lines li>span { color:#306498; font-size:15px; font-weight:500; font-variant-numeric:tabular-nums }
 .stamp span { display:block; color:var(--muted); font-size:14px }
 .block h3 { color:#203b5c; font-size:17px; font-weight:600; line-height:1.6 }
-.paper h3 { font:600 19px/1.48 var(--serif); color:#183859; text-wrap:balance }
+.paper h3 { font:600 19px/1.48 var(--serif); color:#183859 }
 .paper h3:lang(zh-CN) { font:600 17px/1.65 var(--sans) }
 .paper p,.record p { margin-top:5px; color:#415873 }
 .paper .venue { margin-top:0; color:var(--muted) }
