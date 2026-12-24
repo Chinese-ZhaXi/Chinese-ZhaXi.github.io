@@ -9,6 +9,8 @@
   const links = all('nav a');
   const language = one('#language');
   const alternate = language.getAttribute('href');
+  const mirror = one('#mirror-switch');
+  const syncMirror = () => { if (mirror) mirror.hash = currentTarget() ? location.hash : ''; };
   const dialog = one('dialog');
   const input = one('#query');
   const list = one('#results');
@@ -32,6 +34,7 @@
 
   function reflectLocation() {
     const target = currentTarget();
+    syncMirror();
     language.setAttribute('href', alternate + (target ? location.hash : ''));
     markPosition();
   }
@@ -104,6 +107,7 @@
         if (ref) {
           history.replaceState(null,'','#' + ref.id);
           language.setAttribute('href',alternate + '#' + ref.id);
+          syncMirror();
         }
         el.setAttribute('tabindex','-1');
         el.focus({preventScroll:true});
