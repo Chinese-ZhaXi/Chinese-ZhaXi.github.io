@@ -380,3 +380,48 @@ body:has(dialog[open]) { overflow:hidden }
   .dated .head .change-order { margin-left:auto }
 }
 @media print { .change-order { display:none } }
+
+
+/* Local CJK subsets. License and copyright notices in OFL.txt and in each font. */
+@font-face {
+  font-family:"Noto Serif SC Web";
+  font-weight:700;
+  font-display:swap;
+  src:url(noto-serif-sc.woff2) format("woff2");
+  unicode-range:U+2E80-9FFF,U+F900-FFEF;
+}
+@font-face {
+  font-family:"Noto Sans SC Web";
+  font-weight:100 900;
+  font-display:swap;
+  src:url(noto-sans-sc.woff2) format("woff2");
+  unicode-range:U+2E80-9FFF,U+F900-FFEF;
+}
+html[lang=zh-CN] {
+  --sans:"Segoe UI","Noto Sans SC Web","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+  --body:"Times New Roman",Times,"Liberation Serif","Nimbus Roman","Noto Sans SC Web","Noto Sans SC","PingFang SC","Microsoft YaHei",serif;
+  --display:Georgia,"Times New Roman","Noto Serif SC Web","Noto Serif SC","Songti SC","STSong",SimSun,serif;
+}
+html[lang=zh-CN] :is(.brand span,h1,h2,h3:lang(zh-CN),#search-label) {
+  font-family:var(--display);
+  font-weight:700;
+}
+html[lang=zh-CN] .panel h2 { letter-spacing:.045em }
+html[lang=zh-CN] .intro p { line-height:1.94; letter-spacing:.015em }
+html[lang=zh-CN] .interest h3,
+html[lang=zh-CN] .record h3 { line-height:1.65; letter-spacing:.012em }
+html[lang=zh-CN] .subhead { letter-spacing:.025em }
+html[lang=zh-CN] nav a { font-weight:500 }
+html[lang=zh-CN] .lines li { line-height:1.8 }
+html[lang=zh-CN] .record p { line-height:1.85 }
+html[lang=en] :is(h1,.interest h3,.record h3,.subhead,#search-label) {
+  font-family:var(--serif);
+  letter-spacing:0;
+}
+html[lang=en] .record h3 { line-height:1.5 }
+@media (min-width:801px) {
+  html[lang=zh-CN] .intro p { font-size:15.5px }
+  html[lang=zh-CN] .interest h3 { font-size:17px }
+  html[lang=zh-CN] .record h3,
+  html[lang=en] .record h3 { font-size:18px }
+}
