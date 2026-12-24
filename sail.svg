@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 80" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="ice" x2=".9" y2=".5">
+      <stop stop-color="#91c0ed"/>
+      <stop offset=".62" stop-color="#f5faff"/>
+      <stop offset="1" stop-color="#beddf9"/>
+    </linearGradient>
+    <linearGradient id="ocean" x2=".8" y2=".65">
+      <stop stop-color="#346ba6"/>
+      <stop offset=".6" stop-color="#a6d3f8"/>
+      <stop offset="1" stop-color="#5b91c4"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="50" cy="40" rx="50" ry="13.5" transform="rotate(-34 50 40)" stroke="#8aafd6" stroke-dasharray="3 3"/>
+  <path d="M24 13v7m-3.5-3.5h7M78 61v6m-3-3h6M91 35v4m-2-2h4" stroke="#81aedb" stroke-width="1.4"/>
+  <g transform="rotate(17 50 40)">
+    <g stroke="#356da6" stroke-width=".95">
+      <path d="M9 39Q27 27 50 5L49 38Z" fill="url(#ice)"/>
+      <path d="M52 6Q70 25 91 39L52 38Z" fill="url(#ocean)"/>
+      <path d="M91 41Q71 54 51 75L52 42Z" fill="url(#ice)"/>
+      <path d="M49 74Q29 54 9 41L48 42Z" fill="url(#ocean)"/>
+    </g>
+    <path d="m20 32 29 6-18-15m10-9 8 24M60 16l-8 23 17-15m10 8-27 7M80 48l-28-7 18 15M61 64l-9-23M40 64l9-23-19 15M20 48l28-7" stroke="#4578b3" opacity=".65" stroke-width=".6"/>
+    <path d="M6 40h88M51 3 50 77" stroke="#214f84" stroke-width="1.25"/>
+    <g stroke="#1d4775" stroke-width="1.2">
+      <path d="m44 36 5-3 8 2v8l-5 4-8-3Z" fill="#4279b0"/>
+      <path d="m44 36 8 2 5-3-8-2Z" fill="#f3faff"/>
+      <path d="M44 36v8l8 3v-9Z" fill="#e7a24a"/>
+    </g>
+  </g>
+  <path d="M8.5 68C19 83 103 26 91.5 12" stroke="#386fa8" stroke-width="1.2"/>
+  <circle cx="73.4" cy="39" r="3.2" fill="#e7a24a" stroke="#fff"/>
+</svg>
