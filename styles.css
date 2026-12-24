@@ -415,6 +415,9 @@ html[lang=en] :is(h1,.interest h3,.record h3,.subhead,#search-label) {
   letter-spacing:0;
 }
 html[lang=en] .record h3 { line-height:1.5 }
+@media (min-width:661px) and (max-width:1020px) {
+  .paper { grid-template-columns:96px minmax(0,1fr) }
+}
 @media (min-width:801px) {
   html[lang=zh-CN] .intro p { font-size:15.5px }
   html[lang=zh-CN] .interest h3 { font-size:17px }
