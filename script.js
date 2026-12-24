@@ -84,7 +84,9 @@
     const section = el.closest('section,aside');
     const group = baseTitle(one('.subhead',el.closest('.group') || el) || one('h2',section)) || msg('个人信息','Profile');
     const text = el.textContent.replace(/\s+/g,' ').trim();
-    const title = one('h3',el)?.textContent || one('h1',el)?.textContent || one('a',el)?.textContent ||
+    const award = el.closest('.honors') && one('b',el);
+    const title = award ? one('div',el).textContent + ' · ' + award.textContent :
+      one('h3',el)?.textContent || one('h1',el)?.textContent || one('a',el)?.textContent ||
       one('p',el)?.textContent || one('div',el)?.innerText || text;
     return {el, group, title, words:normalize(group + text + (one('a',el)?.href || ''))};
   });
