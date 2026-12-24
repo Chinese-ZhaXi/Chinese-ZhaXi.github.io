@@ -414,6 +414,7 @@ html[lang=zh-CN] .subhead { letter-spacing:.025em }
 html[lang=zh-CN] nav a { font-weight:500 }
 html[lang=zh-CN] .lines li { line-height:1.8 }
 html[lang=zh-CN] .record p { line-height:1.85 }
+html[lang=en] .bar :is(nav,#hamburger,#mirror-switch) { font-family:var(--serif) }
 html[lang=en] :is(h1,.interest h3,.record h3,.subhead,#search-label) {
   font-family:var(--serif);
   letter-spacing:0;
