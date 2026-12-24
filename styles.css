@@ -132,6 +132,16 @@ html[lang=en] .interest h3 { font-size:17px }
 .actions button { display:inline-flex; align-items:center; gap:6px }
 .actions button svg { width:16px; height:16px }
 .record a { color:var(--blue) }
+.metric-note,.paper p.nonjournal { color:#556d85; font-size:14px; line-height:1.65 }
+.metric-note { margin:13px 0 0; text-wrap:pretty }
+.journal { margin:10px 0; border-left:2px solid #aac6df; padding-left:13px }
+.journal p.venue { margin:0; color:#1f456e; font-size:16px; line-height:1.55 }
+.journal .venue-label { font-size:.9em; color:#526e89; margin-right:5px }
+.paper .journal .metrics { display:flex; flex-wrap:wrap; align-items:baseline; gap:2px 24px; margin-top:2px; font-size:14px; line-height:1.6; color:#546c83; font-variant-numeric:tabular-nums; overflow:clip; overflow-clip-margin:4px }
+.metrics span { position:relative }
+.metrics span + span::before { content:""; position:absolute; width:1px; height:1em; top:.32em; left:-12px; background:#bdcfdf }
+.journal a,.metric-note a { color:#205991; text-decoration:underline; text-decoration-color:#b5cbdf; text-underline-offset:3px }
+.journal a:hover,.metric-note a:hover { color:#0e3b73; text-decoration-color:currentColor }
 
 
 .record,.paper,.lines li { padding:23px 0 }
@@ -280,7 +290,8 @@ body:has(dialog[open]) { overflow:hidden }
   .record time,.stamp,.paper time,.lines li>span { display:block; font-size:13px; margin-bottom:4px }
   .stamp span { display:inline; padding-left:8px; font-size:13px }
   .contents { gap:3px 19px; padding:10px 0 13px }
-  html[lang=zh-CN] .contents a:nth-child(4) { margin-right:12px }
+  .paper .journal .metrics,.paper p.nonjournal,.metric-note { font-size:13px }
+  .journal { padding-left:10px }
   .contents a { font-size:13px; gap:4px; padding-block:5px }
   .block .subhead { font-size:15px; padding:9px 12px }
   .total { font-size:13px }
