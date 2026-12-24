@@ -88,6 +88,60 @@
       one('p',el)?.textContent || one('div',el)?.innerText || text;
     return {el, group, title, words:normalize(group + text + (one('a',el)?.href || ''))};
   });
+
+// Move original nodes so search, links and assistive reading order stay in sync.
+  for (const section of all('.dated')) {
+    const toggle = one('.change-order',section);
+    const entries = one('.entries',section);
+    const byTopic = document.createDocumentFragment();
+    const rows = all('[data-search]',entries).map(node => ({
+      node,
+      category: one('.subhead',node.closest('.group')).textContent,
+      date: one('time',node).dateTime,
+      parent: node.parentElement,
+      placeholder: document.createComment(''),
+    })).sort((a,b) => b.date.localeCompare(a.date));
+    function setOrder(together) {
+      if (together) {
+        byTopic.append(...entries.childNodes);
+        for (const {node,category,parent,placeholder} of rows) {
+          node.replaceWith(placeholder);
+          const label = document.createElement('div');
+          label.className = 'category-label';
+          label.textContent = category;
+          node.children[1].prepend(label);
+          if (node.tagName === 'LI') {
+            const list = document.createElement('ul');
+            list.className = parent.className;
+            list.append(node);
+            entries.append(list);
+          } else {
+            entries.append(node);
+          }
+        }
+      } else {
+        for (const {node,placeholder} of rows) {
+          one('.category-label',node).remove();
+          placeholder.replaceWith(node);
+        }
+        entries.replaceChildren(byTopic);
+      }
+      entries.classList.toggle('chronological',together);
+      one('span',toggle).textContent = together ? msg('按类别查看','View by category') : msg('按时间合排','View by date');
+    }
+    toggle.hidden = false;
+    toggle.addEventListener('click',() => setOrder(!entries.classList.contains('chronological')));
+    window.addEventListener('hashchange',() => {
+      const id = location.hash.slice(1);
+      if (id && byTopic.getElementById(id)) {
+        setOrder(false);
+        document.getElementById(id).scrollIntoView();
+        reflectLocation();
+      }
+    });
+  }
+
+
   function find() {
     const q = normalize(input.value);
     list.replaceChildren();

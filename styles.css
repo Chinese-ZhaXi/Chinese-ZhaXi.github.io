@@ -349,3 +349,34 @@ body:has(dialog[open]) { overflow:hidden }
   .utilities { gap:8px }
   .utilities a { font-size:13px }
 }
+
+.dated .head { min-height:39px; padding-bottom:16px }
+.dated .entries { padding-top:18px }
+.change-order { display:inline-flex; gap:7px; align-items:center; justify-content:center; font-size:14px; line-height:1.5; min-height:30px; letter-spacing:.01em; color:var(--blue); flex:none }
+.change-order:hover span { text-underline-offset:4px; text-decoration:underline }
+.change-order .icon { width:16px; height:16px }
+.dated time { white-space:nowrap; font-variant-numeric:tabular-nums }
+.dated .lines li>span small { font-size:13px; font-weight:400; line-height:1.55; margin-top:1px }
+.dated .lines li>span { min-width:0 }
+.dated .group { margin:0 0 14px }
+.dated .entries .subhead { margin:0 }
+.dated .group:last-child { margin-bottom:6px }
+.dated .entries > div + div, .dated #patents .group + .group, .dated #service .group + .group { margin-top:14px }
+.dated .entries.chronological { padding-top:0 }
+.chronological > * + * { border-top:1px solid var(--line) }
+.chronological .record + .record { border-top:1px solid var(--line) }
+.category-label { color:#547294; font-size:13px; line-height:1.55; margin-bottom:4px }
+@media(max-width:660px) {
+  .dated .head { gap:8px; padding-bottom:12px }
+  .dated .entries { padding-top:14px }
+  .change-order { font-size:13px; gap:4px }
+  .change-order .icon { width:14px; height:14px }
+  .dated .lines li>span small { display:inline; margin-left:12px }
+  .dated .record .stamp { display:flex; align-items:baseline; gap:6px }
+  .category-label { margin-top:1px; margin-bottom:3px }
+}
+@media(max-width:480px) {
+  .dated .head { flex-wrap:wrap; row-gap:2px }
+  .dated .head .change-order { margin-left:auto }
+}
+@media print { .change-order { display:none } }

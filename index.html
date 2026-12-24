@@ -16,8 +16,8 @@
   <link rel="alternate" hreflang="zh-CN" href="https://chinese-zhaxi.github.io/">
   <link rel="alternate" hreflang="en" href="https://chinese-zhaxi.github.io/en.html">
   <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
-  <link rel="stylesheet" href="styles.css?v=6">
-  <script src="script.js?v=4" defer></script>
+  <link rel="stylesheet" href="styles.css?v=7">
+  <script src="script.js?v=5" defer></script>
 </head>
 <body id="home">
   <a class="skip" href="#main">跳至正文</a>
@@ -228,83 +228,155 @@
         </article>
       </div>
     </section>
-    <section class="panel block" id="projects">
-      <h2>科研项目 <small lang="en">Research Projects</small></h2>
-      <article class="record" id="thermal" data-search>
-        <div class="stamp">2026 <span>主持</span></div>
-        <div><h3>基于物理信息神经网络与热成像的太阳帆在轨热参数反演研究</h3><p>将热传导方程写入神经网络的训练约束，用模拟温度场研究帆面热参数的可辨识性。项目从一维稳态传热模型出发，考察测温噪声对反演结果的影响。</p></div>
-      </article>
-      <article class="record" id="radar" data-search>
-        <div class="stamp">2025 <span>参与</span></div>
-        <div><h3>基于双参微物理方案的雷达反射率因子 EnKF 直接同化在台风预报中的应用研究</h3><p>负责多源观测数据的清洗与质量控制，为集合卡尔曼滤波（EnKF）直接同化雷达反射率提供标准化输入。</p></div>
-      </article>
-      <div class="group" id="patents">
-        <h3 class="subhead">发明专利与软件著作权</h3>
-        <ul class="lines">
-          <li data-search><span>授权发明专利</span><div><a href="https://patents.google.com/patent/CN120994043B/zh" target="_blank" rel="noopener noreferrer">一种基于深度学习的服务器集群能耗优化调整方法和系统<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>CN120994043B · 2025.12.23 · 第三发明人，专利权人南京信息工程大学</small></div></li>
-          <li data-search><span>软件著作权</span><div>面向空间环境的科学计算容错与自愈中间件系统 V1.0<small>2026SR0569756 · 2026.04.17 · 共同著作权人，署名第二</small></div></li>
-          <li data-search><span>软件著作权</span><div>刺绣数字化识别保存系统（智绣云鉴） V1.0<small>2025SR1700403 · 2025.09.04 · 共同著作权人，署名第一</small></div></li>
-          <li data-search><span>软件著作权</span><div>基于语音的情绪识别系统（灵犀声鉴） V1.0<small>2025SR0744625 · 2025.05.08 · 唯一著作权人</small></div></li>
-        </ul>
+    <section class="panel block dated" id="projects">
+      <div class="head">
+        <h2>科研项目 <small lang="en">Research Projects</small></h2>
+        <button class="change-order" type="button" aria-controls="projects-entries" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4v16m-3-3 3 3 3-3M11 5h11M11 11h8M11 17h5"/></svg><span>按时间合排</span></button>
+      </div>
+      <div class="entries" id="projects-entries">
+      <div class="group" id="training">
+        <h3 class="subhead">大学生创新训练项目</h3>
+        <article class="record" id="thermal" data-search>
+          <div class="stamp"><time datetime="2026-04">2026.04</time> <span>主持</span></div>
+          <div><h3>基于物理信息神经网络与热成像的太阳帆在轨热参数反演研究</h3><p>将热传导方程写入神经网络的训练约束，用模拟温度场研究帆面热参数的可辨识性。项目从一维稳态传热模型出发，考察测温噪声对反演结果的影响。</p></div>
+        </article>
+        <article class="record" id="radar" data-search>
+          <div class="stamp"><time datetime="2025-04">2025.04</time> <span>参与</span></div>
+          <div><h3>基于双参微物理方案的雷达反射率因子 EnKF 直接同化在台风预报中的应用研究</h3><p>负责多源观测数据的清洗与质量控制，为集合卡尔曼滤波（EnKF）直接同化雷达反射率提供标准化输入。</p></div>
+        </article>
       </div>
       <div class="group" id="projects-extra">
-        <h3 class="subhead">创新实践</h3>
+        <h3 class="subhead">创新创业实践</h3>
         <ul class="lines">
-          <li data-search><span>2025</span><div>光帆零碳超算 · 负责人<small>面向空间计算的太阳帆平台概念设计。</small></div></li>
-          <li data-search><span>2025</span><div>稚护灵环 · 负责人<small>面向儿童分离焦虑场景的智能手环项目，入驻南京信息工程大学大学生创业园。</small></div></li>
+          <li data-search><span><time datetime="2025-06">2025.06</time><small>项目计划书</small></span><div>光帆零碳超算 · 负责人<small>面向空间计算的太阳帆平台概念设计。</small></div></li>
+          <li data-search><span><time datetime="2025-01">2025.01</time><small>项目启动</small></span><div>稚护灵环 · 负责人<small>面向儿童分离焦虑场景的智能手环项目，入驻南京信息工程大学大学生创业园。</small></div></li>
         </ul>
+      </div>
+      <div id="patents">
+      <div class="group" id="software">
+        <h3 class="subhead">软件著作权</h3>
+        <ul class="lines">
+          <li data-search><span><time datetime="2026-04-17">2026.04.17</time></span><div>面向空间环境的科学计算容错与自愈中间件系统 V1.0<small>2026SR0569756 · 共同著作权人，署名第二</small></div></li>
+          <li data-search><span><time datetime="2025-09-04">2025.09.04</time></span><div>刺绣数字化识别保存系统（智绣云鉴） V1.0<small>2025SR1700403 · 共同著作权人，署名第一</small></div></li>
+          <li data-search><span><time datetime="2025-05-08">2025.05.08</time></span><div>基于语音的情绪识别系统（灵犀声鉴） V1.0<small>2025SR0744625 · 唯一著作权人</small></div></li>
+        </ul>
+      </div>
+      <div class="group" id="inventions">
+        <h3 class="subhead">授权发明专利</h3>
+        <ul class="lines">
+          <li data-search><span><time datetime="2025-12-23">2025.12.23</time></span><div><a href="https://patents.google.com/patent/CN120994043B/zh" target="_blank" rel="noopener noreferrer">一种基于深度学习的服务器集群能耗优化调整方法和系统<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>CN120994043B · 第三发明人，专利权人南京信息工程大学</small></div></li>
+        </ul>
+      </div>
       </div>
       <div class="group" id="books">
         <h3 class="subhead">书稿与自学读本（未出版）</h3>
         <ul class="lines">
+          <li data-search><span><time datetime="2026-06">2026.06</time></span><div>《从本科数学到研究生应用数学：概念、结构、计算与工程应用的重新连接》</div></li>
           <li data-search><span><time datetime="2026-05">2026.05</time></span><div>《MATLAB 实战：从脚本到可复现建模项目》</div></li>
           <li data-search><span><time datetime="2026-05">2026.05</time></span><div>《和 Codex 一起学 AI 时代的软件工程》</div></li>
-          <li data-search><span><time datetime="2026-06">2026.06</time></span><div>《从本科数学到研究生应用数学：概念、结构、计算与工程应用的重新连接》</div></li>
         </ul>
       </div>
+      </div>
     </section>
-    <section class="panel block" id="talks">
-      <h2>学术交流 <small lang="en">Talks &amp; Service</small></h2>
-      <article class="record" data-search><time datetime="2026-11">2026.11</time><div><h3>2026 学生微纳卫星技术国际论坛</h3><p><a href="#sail-reliability">口头报告 · 太阳帆算力模块的热–姿态耦合与热可靠度 <svg aria-hidden="true" class="icon forward" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></p></div></article>
-      <article class="record" data-search><time datetime="2025-08">2025.08</time><div><h3>中国宇航学会空间太阳能电站专业委员会 2025 年学术交流会</h3><p><a href="#l1">口头报告 · 日地 L1 点太阳帆超级计算机系统设计 <svg aria-hidden="true" class="icon forward" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></p></div></article>
-      <div class="group" id="service">
-        <h3 class="subhead">学术服务与校园经历</h3>
+    <section class="panel block dated" id="talks">
+      <div class="head">
+        <h2>学术交流 <small lang="en">Talks &amp; Service</small></h2>
+        <button class="change-order" type="button" aria-controls="talks-entries" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4v16m-3-3 3 3 3-3M11 5h11M11 11h8M11 17h5"/></svg><span>按时间合排</span></button>
+      </div>
+      <div class="entries" id="talks-entries">
+      <div class="group" id="presentations">
+        <h3 class="subhead">会议报告</h3>
+        <article class="record" data-search>
+          <div class="stamp"><time datetime="2026-11">2026.11</time></div>
+          <div><h3>2026 学生微纳卫星技术国际论坛</h3><p><a href="#sail-reliability">口头报告 · 太阳帆算力模块的热–姿态耦合与热可靠度 <svg aria-hidden="true" class="icon forward" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></p></div>
+        </article>
+        <article class="record" data-search>
+          <div class="stamp"><time datetime="2025-08">2025.08</time></div>
+          <div><h3>中国宇航学会空间太阳能电站专业委员会 2025 年学术交流会</h3><p><a href="#l1">口头报告 · 日地 L1 点太阳帆超级计算机系统设计 <svg aria-hidden="true" class="icon forward" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></p></div>
+        </article>
+      </div>
+      <div id="service">
+      <div class="group" id="campus-roles">
+        <h3 class="subhead">校园任职</h3>
         <ul class="lines">
-          <li data-search><span>2026.09</span><div><a href="https://news.nuist.edu.cn/info/1006/131263.htm" target="_blank" rel="noopener noreferrer">南京信息工程大学数学与统计学院科协主席<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div></li>
-          <li data-search><span>2026.08</span><div>IEEE CCPQT 2026 受邀审稿人</div></li>
-          <li data-search><span>2026.04</span><div>参加湖南卫视《夺金2026》，介绍光帆零碳超算项目。</div></li>
-          <li data-search><span>2025.09</span><div>数学与统计学院科协科普宣传部部长</div></li>
-          <li data-search><span>2025.06</span><div>中国宇航学会学生会员</div></li>
-          <li data-search><span>2025.02</span><div>参加“优秀学子母校行”社会实践，团队获校级先进团队。</div></li>
-          <li data-search><span>2024–2025</span><div>信息与计算科学专业班级学习委员</div></li>
+          <li data-search><span><time datetime="2026-09">2026.09</time><small>校方报道</small></span><div><a href="https://news.nuist.edu.cn/info/1006/131263.htm" target="_blank" rel="noopener noreferrer">南京信息工程大学数学与统计学院科协主席<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div></li>
+          <li data-search><span><time datetime="2025-09">2025.09</time></span><div>数学与统计学院科协科普宣传部部长</div></li>
+          <li data-search><span><time datetime="2024-09">2024.09</time></span><div>信息与计算科学专业班级学习委员</div></li>
         </ul>
       </div>
+      <div class="group" id="academic-service">
+        <h3 class="subhead">学术服务与学会会员</h3>
+        <ul class="lines">
+          <li data-search><span><time datetime="2026-08">2026.08</time></span><div>IEEE CCPQT 2026 受邀审稿人</div></li>
+          <li data-search><span><time datetime="2025-06">2025.06</time></span><div>中国宇航学会学生会员</div></li>
+        </ul>
+      </div>
+      <div class="group" id="outreach">
+        <h3 class="subhead">公众交流与社会实践</h3>
+        <ul class="lines">
+          <li data-search><span><time datetime="2026-04">2026.04</time></span><div>参加湖南卫视《夺金2026》，介绍光帆零碳超算项目。</div></li>
+          <li data-search><span><time datetime="2025-02">2025.02</time></span><div>参加“优秀学子母校行”社会实践，团队获校级先进团队。</div></li>
+        </ul>
+      </div>
+      </div>
+      </div>
     </section>
-    <section class="panel block" id="experience">
-      <h2>荣誉奖励 <small lang="en">Honors &amp; Awards</small></h2>
-      <ul class="lines honors">
-        <li data-search><span>2026</span><div>美国大学生数学建模竞赛（MCM）</div><b>Honorable Mention</b></li>
-        <li data-search><span>2026</span><div>“挑战杯”大学生创业计划竞赛校赛</div><b>银奖</b></li>
-        <li data-search><span>2025</span><div>中国国际大学生创新大赛校内选拔赛 · 锦绣前程</div><b>金奖</b></li>
-        <li data-search><span>2025</span><div>中国国际大学生创新大赛校内选拔赛 · 稚护灵环</div><b>铜奖</b></li>
-        <li data-search><span>2025</span><div>南京信息工程大学第十九届数学建模竞赛</div><b>一等奖</b></li>
-        <li data-search><span>2025</span><div>春晖中国留学人员创新创业优秀成果</div><b>团队入选</b></li>
-        <li data-search><span>2025</span><div>南京市第十届青年大学生创业计划书大赛 · 太阳帆超级计算机</div><b>三等奖</b></li>
-        <li data-search><span>2025</span><div>南京市第十届青年大学生创业计划书大赛 · 稚护灵环</div><b>优胜奖</b></li>
-        <li data-search><span>2025</span><div>第二十七届中国机器人及人工智能大赛省级选拔赛 · 新质生产力创新设计专项赛</div><b>优秀奖</b></li>
-      </ul>
+    <section class="panel block dated" id="experience">
+      <div class="head">
+        <h2>荣誉奖励 <small lang="en">Honors &amp; Awards</small></h2>
+        <button class="change-order" type="button" aria-controls="experience-entries" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4v16m-3-3 3 3 3-3M11 5h11M11 11h8M11 17h5"/></svg><span>按时间合排</span></button>
+      </div>
+      <div class="entries" id="experience-entries">
+      <div class="group" id="academic-awards">
+        <h3 class="subhead">学科竞赛</h3>
+        <ul class="lines honors">
+          <li data-search><span><time datetime="2026-05">2026.05</time></span><div>美国大学生数学建模竞赛（MCM）</div><b>Honorable Mention</b></li>
+          <li data-search><span><time datetime="2025-07">2025.07</time></span><div>第二十七届中国机器人及人工智能大赛省级选拔赛 · 新质生产力创新设计专项赛</div><b>优秀奖</b></li>
+          <li data-search><span><time datetime="2025-06">2025.06</time></span><div>南京信息工程大学第十九届数学建模竞赛</div><b>一等奖</b></li>
+        </ul>
+      </div>
+      <div class="group" id="university-awards">
+        <h3 class="subhead">校级创新创业竞赛</h3>
+        <ul class="lines honors">
+          <li data-search><span><time datetime="2026-04">2026.04</time></span><div>“挑战杯”大学生创业计划竞赛校赛</div><b>银奖</b></li>
+          <li data-search><span><time datetime="2025-06">2025.06</time></span><div>中国国际大学生创新大赛校内选拔赛 · 锦绣前程</div><b>金奖</b></li>
+          <li data-search><span><time datetime="2025-06">2025.06</time></span><div>中国国际大学生创新大赛校内选拔赛 · 稚护灵环</div><b>铜奖</b></li>
+        </ul>
+      </div>
+      <div class="group" id="venture-awards">
+        <h3 class="subhead">校外创新创业奖项与入选成果</h3>
+        <ul class="lines honors">
+          <li data-search><span><time datetime="2025-12">2025.12</time></span><div>春晖中国留学人员创新创业优秀成果</div><b>团队入选</b></li>
+          <li data-search><span><time datetime="2025-10">2025.10</time></span><div>南京市第十届青年大学生创业计划书大赛 · 太阳帆超级计算机</div><b>三等奖</b></li>
+          <li data-search><span><time datetime="2025-10">2025.10</time></span><div>南京市第十届青年大学生创业计划书大赛 · 稚护灵环</div><b>优胜奖</b></li>
+        </ul>
+      </div>
+      </div>
     </section>
-    <section class="panel block" id="media">
-      <h2>媒体与校园报道 <small lang="en">Media &amp; Campus News</small></h2>
-      <ul class="lines media">
-        <li data-search><span>2026.09</span><div><a href="https://news.nuist.edu.cn/info/1006/131263.htm" target="_blank" rel="noopener noreferrer">数学与统计学院面向新生开展学生组织及课外实践宣讲活动<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>南信大新闻网</small></div></li>
-        <li data-search><span>2026.04</span><div><a href="https://news.nuist.edu.cn/info/1006/130031.htm" target="_blank" rel="noopener noreferrer">数统院举办中国国际大学生创新大赛（2026）院赛项目评审会<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>南信大新闻网 · 署名稿</small></div></li>
-        <li data-search><span>2026.04</span><div><a href="https://www.yangtse.com/news/wy/202604/t20260419_343802.html" target="_blank" rel="noopener noreferrer">一档创业节目对大多数无创业意向的观众有何价值？《夺金2026》总导演这样答<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>扬子晚报</small></div></li>
-        <li data-search><span>2026.04</span><div><a href="https://www.yangtse.com/news/wy/202604/t20260412_341469.html" target="_blank" rel="noopener noreferrer">《夺金2026》空天海洋与低空经济赛道高能开赛<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>扬子晚报</small></div></li>
-        <li data-search><span>2026.04</span><div><a href="https://www.dutenews.com/n/article/10577407" target="_blank" rel="noopener noreferrer">卫星推进、跨介质飞行……《夺金2026》这期太硬核！最后 3 个晋级名额谁能拿下？<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>深圳特区报 · 读特</small></div></li>
-        <li data-search><span>2026.04</span><div><a href="https://www.chinanews.com.cn/cul/2026/04-19/10606511.shtml" target="_blank" rel="noopener noreferrer">如何帮助创业者发现问题？《夺金2026》导演谈创作理念<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>中国新闻网</small></div></li>
-        <li data-search><span>2025.06</span><div><a href="https://news.nuist.edu.cn/info/1006/126707.htm" target="_blank" rel="noopener noreferrer">数统院在 2024–2025 学年学生创新创业工作中再创佳绩<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>南信大新闻网 · 署名稿</small></div></li>
-      </ul>
+    <section class="panel block dated" id="media">
+      <div class="head">
+        <h2>媒体与校园报道 <small lang="en">Media &amp; Campus News</small></h2>
+        <button class="change-order" type="button" aria-controls="media-entries" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4v16m-3-3 3 3 3-3M11 5h11M11 11h8M11 17h5"/></svg><span>按时间合排</span></button>
+      </div>
+      <div class="entries" id="media-entries">
+      <div class="group" id="campus-news">
+        <h3 class="subhead">校园报道</h3>
+        <ul class="lines media">
+          <li data-search><span><time datetime="2026-09-17">2026.09.17</time></span><div><a href="https://news.nuist.edu.cn/info/1006/131263.htm" target="_blank" rel="noopener noreferrer">数学与统计学院面向新生开展学生组织及课外实践宣讲活动<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>南信大新闻网</small></div></li>
+          <li data-search><span><time datetime="2026-04-30">2026.04.30</time></span><div><a href="https://news.nuist.edu.cn/info/1006/130031.htm" target="_blank" rel="noopener noreferrer">数统院举办中国国际大学生创新大赛（2026）院赛项目评审会<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>南信大新闻网 · 署名稿</small></div></li>
+          <li data-search><span><time datetime="2025-06-27">2025.06.27</time></span><div><a href="https://news.nuist.edu.cn/info/1006/126707.htm" target="_blank" rel="noopener noreferrer">数统院在 2024–2025 学年学生创新创业工作中再创佳绩<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>南信大新闻网 · 署名稿</small></div></li>
+        </ul>
+      </div>
+      <div class="group" id="press">
+        <h3 class="subhead">媒体报道</h3>
+        <ul class="lines media">
+          <li data-search><span><time datetime="2026-04-19">2026.04.19</time></span><div><a href="https://www.yangtse.com/news/wy/202604/t20260419_343802.html" target="_blank" rel="noopener noreferrer">一档创业节目对大多数无创业意向的观众有何价值？《夺金2026》总导演这样答<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>扬子晚报</small></div></li>
+          <li data-search><span><time datetime="2026-04-19">2026.04.19</time></span><div><a href="https://www.chinanews.com.cn/cul/2026/04-19/10606511.shtml" target="_blank" rel="noopener noreferrer">如何帮助创业者发现问题？《夺金2026》导演谈创作理念<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>中国新闻网</small></div></li>
+          <li data-search><span><time datetime="2026-04-12">2026.04.12</time></span><div><a href="https://www.yangtse.com/news/wy/202604/t20260412_341469.html" target="_blank" rel="noopener noreferrer">《夺金2026》空天海洋与低空经济赛道高能开赛<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>扬子晚报</small></div></li>
+          <li data-search><span><time datetime="2026-04-12">2026.04.12</time></span><div><a href="https://www.dutenews.com/n/article/10577407" target="_blank" rel="noopener noreferrer">卫星推进、跨介质飞行……《夺金2026》这期太硬核！最后 3 个晋级名额谁能拿下？<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>深圳特区报 · 读特</small></div></li>
+        </ul>
+      </div>
+      </div>
     </section>
   </main>
   <footer>

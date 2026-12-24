@@ -16,8 +16,8 @@
   <link rel="alternate" hreflang="zh-CN" href="https://chinese-zhaxi.github.io/">
   <link rel="alternate" hreflang="en" href="https://chinese-zhaxi.github.io/en.html">
   <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
-  <link rel="stylesheet" href="styles.css?v=6">
-  <script src="script.js?v=4" defer></script>
+  <link rel="stylesheet" href="styles.css?v=7">
+  <script src="script.js?v=5" defer></script>
 </head>
 <body id="home">
   <a class="skip" href="#main">Skip to content</a>
@@ -228,83 +228,155 @@
         </article>
       </div>
     </section>
-    <section class="panel block" id="projects">
-      <h2>Research Projects</h2>
-      <article class="record" id="thermal" data-search>
-        <div class="stamp">2026 <span>Lead</span></div>
-        <div><h3>Estimating solar sail thermal properties with infrared imaging and physics-informed neural networks</h3><p>I use the heat equation to constrain the network and simulated temperature fields to test which thermal properties can be identified. A one-dimensional steady-state model lets us study the effect of measurement noise.</p></div>
-      </article>
-      <article class="record" id="radar" data-search>
-        <div class="stamp">2025 <span>Member</span></div>
-        <div><h3>Assimilating radar reflectivity for typhoon forecasting with double-moment microphysics</h3><p>I cleaned observations from multiple sources and checked data quality before radar reflectivity was assimilated using an ensemble Kalman filter (EnKF).</p></div>
-      </article>
-      <div class="group" id="patents">
-        <h3 class="subhead">Patent and software registrations</h3>
-        <ul class="lines">
-          <li data-search><span>Patent</span><div><a href="https://patents.google.com/patent/CN120994043B/zh" target="_blank" rel="noopener noreferrer">Deep learning for energy optimization in server clusters<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>CN120994043B · 2025.12.23 · Third inventor, assigned to NUIST</small></div></li>
-          <li data-search><span>Software</span><div>Fault-tolerant, self-healing middleware for scientific computing in space V1.0<small>2026SR0569756 · 2026.04.17 · Co-owner, listed second</small></div></li>
-          <li data-search><span>Software</span><div>Embroidery digitization and archiving system V1.0<small>2025SR1700403 · 2025.09.04 · Co-owner, listed first</small></div></li>
-          <li data-search><span>Software</span><div>Speech-based emotion recognition system V1.0<small>2025SR0744625 · 2025.05.08 · Sole owner</small></div></li>
-        </ul>
+    <section class="panel block dated" id="projects">
+      <div class="head">
+        <h2>Research Projects</h2>
+        <button class="change-order" type="button" aria-controls="projects-entries" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4v16m-3-3 3 3 3-3M11 5h11M11 11h8M11 17h5"/></svg><span>View by date</span></button>
+      </div>
+      <div class="entries" id="projects-entries">
+      <div class="group" id="training">
+        <h3 class="subhead">Undergraduate research projects</h3>
+        <article class="record" id="thermal" data-search>
+          <div class="stamp"><time datetime="2026-04">2026.04</time> <span>Lead</span></div>
+          <div><h3>Estimating solar sail thermal properties with infrared imaging and physics-informed neural networks</h3><p>I use the heat equation to constrain the network and simulated temperature fields to test which thermal properties can be identified. A one-dimensional steady-state model lets us study the effect of measurement noise.</p></div>
+        </article>
+        <article class="record" id="radar" data-search>
+          <div class="stamp"><time datetime="2025-04">2025.04</time> <span>Member</span></div>
+          <div><h3>Assimilating radar reflectivity for typhoon forecasting with double-moment microphysics</h3><p>I cleaned observations from multiple sources and checked data quality before radar reflectivity was assimilated using an ensemble Kalman filter (EnKF).</p></div>
+        </article>
       </div>
       <div class="group" id="projects-extra">
-        <h3 class="subhead">Student innovation</h3>
+        <h3 class="subhead">Student ventures</h3>
         <ul class="lines">
-          <li data-search><span>2025</span><div>Solar sail computing platform · Project lead<small>A solar sail concept for space-based computing.</small></div></li>
-          <li data-search><span>2025</span><div>Zhihu Linghuan · Project lead<small>A smart wristband project for families experiencing separation anxiety, hosted by the NUIST student incubator.</small></div></li>
+          <li data-search><span><time datetime="2025-06">2025.06</time><small>Project proposal</small></span><div>Solar sail computing platform · Project lead<small>A solar sail concept for space-based computing.</small></div></li>
+          <li data-search><span><time datetime="2025-01">2025.01</time><small>Project launch</small></span><div>Zhihu Linghuan · Project lead<small>A smart wristband project for families experiencing separation anxiety, hosted by the NUIST student incubator.</small></div></li>
         </ul>
+      </div>
+      <div id="patents">
+      <div class="group" id="software">
+        <h3 class="subhead">Software copyright registrations</h3>
+        <ul class="lines">
+          <li data-search><span><time datetime="2026-04-17">2026.04.17</time></span><div>Fault-tolerant, self-healing middleware for scientific computing in space V1.0<small>2026SR0569756 · Co-owner, listed second</small></div></li>
+          <li data-search><span><time datetime="2025-09-04">2025.09.04</time></span><div>Embroidery digitization and archiving system V1.0<small>2025SR1700403 · Co-owner, listed first</small></div></li>
+          <li data-search><span><time datetime="2025-05-08">2025.05.08</time></span><div>Speech-based emotion recognition system V1.0<small>2025SR0744625 · Sole owner</small></div></li>
+        </ul>
+      </div>
+      <div class="group" id="inventions">
+        <h3 class="subhead">Granted patent</h3>
+        <ul class="lines">
+          <li data-search><span><time datetime="2025-12-23">2025.12.23</time></span><div><a href="https://patents.google.com/patent/CN120994043B/zh" target="_blank" rel="noopener noreferrer">Deep learning for energy optimization in server clusters<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>CN120994043B · Third inventor, assigned to NUIST</small></div></li>
+        </ul>
+      </div>
       </div>
       <div class="group" id="books">
         <h3 class="subhead">Unpublished manuscripts and study guides</h3>
         <ul class="lines">
+          <li data-search><span><time datetime="2026-06">2026.06</time></span><div>From undergraduate mathematics to graduate applied mathematics, connecting concepts, structures, computation and engineering</div></li>
           <li data-search><span><time datetime="2026-05">2026.05</time></span><div>Practical MATLAB, from scripts to reproducible modeling projects</div></li>
           <li data-search><span><time datetime="2026-05">2026.05</time></span><div>Learning software engineering with Codex in the age of AI</div></li>
-          <li data-search><span><time datetime="2026-06">2026.06</time></span><div>From undergraduate mathematics to graduate applied mathematics, connecting concepts, structures, computation and engineering</div></li>
         </ul>
       </div>
+      </div>
     </section>
-    <section class="panel block" id="talks">
-      <h2>Talks &amp; Service</h2>
-      <article class="record" data-search><time datetime="2026-11">2026.11</time><div><h3>2026 International Forum on Student Micro/Nano-Satellite Technology</h3><p><a href="#sail-reliability">Oral presentation on thermal reliability in solar sail computing modules <svg aria-hidden="true" class="icon forward" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></p></div></article>
-      <article class="record" data-search><time datetime="2025-08">2025.08</time><div><h3>2025 meeting of the Space Solar Power Station Committee, Chinese Society of Astronautics</h3><p><a href="#l1">Oral presentation on a solar sail supercomputer at Sun–Earth L1 <svg aria-hidden="true" class="icon forward" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></p></div></article>
-      <div class="group" id="service">
-        <h3 class="subhead">Service and campus activities</h3>
+    <section class="panel block dated" id="talks">
+      <div class="head">
+        <h2>Talks &amp; Service</h2>
+        <button class="change-order" type="button" aria-controls="talks-entries" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4v16m-3-3 3 3 3-3M11 5h11M11 11h8M11 17h5"/></svg><span>View by date</span></button>
+      </div>
+      <div class="entries" id="talks-entries">
+      <div class="group" id="presentations">
+        <h3 class="subhead">Conference presentations</h3>
+        <article class="record" data-search>
+          <div class="stamp"><time datetime="2026-11">2026.11</time></div>
+          <div><h3>2026 International Forum on Student Micro/Nano-Satellite Technology</h3><p><a href="#sail-reliability">Oral presentation on thermal reliability in solar sail computing modules <svg aria-hidden="true" class="icon forward" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></p></div>
+        </article>
+        <article class="record" data-search>
+          <div class="stamp"><time datetime="2025-08">2025.08</time></div>
+          <div><h3>2025 meeting of the Space Solar Power Station Committee, Chinese Society of Astronautics</h3><p><a href="#l1">Oral presentation on a solar sail supercomputer at Sun–Earth L1 <svg aria-hidden="true" class="icon forward" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></p></div>
+        </article>
+      </div>
+      <div id="service">
+      <div class="group" id="campus-roles">
+        <h3 class="subhead">Student leadership</h3>
         <ul class="lines">
-          <li data-search><span>2026.09</span><div><a href="https://news.nuist.edu.cn/info/1006/131263.htm" target="_blank" rel="noopener noreferrer">President, Student Association for Science and Technology, School of Mathematics and Statistics<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div></li>
-          <li data-search><span>2026.08</span><div>Invited reviewer, IEEE CCPQT 2026</div></li>
-          <li data-search><span>2026.04</span><div>Presented the solar sail computing project on Hunan TV’s Duo Jin 2026.</div></li>
-          <li data-search><span>2025.09</span><div>Head of science outreach, School of Mathematics and Statistics</div></li>
-          <li data-search><span>2025.06</span><div>Student member, Chinese Society of Astronautics</div></li>
-          <li data-search><span>2025.02</span><div>Participated in the alumni school outreach program. The team received a university award.</div></li>
-          <li data-search><span>2024–2025</span><div>Class academic representative, Information and Computing Science</div></li>
+          <li data-search><span><time datetime="2026-09">2026.09</time><small>Campus news</small></span><div><a href="https://news.nuist.edu.cn/info/1006/131263.htm" target="_blank" rel="noopener noreferrer">President, Student Association for Science and Technology, School of Mathematics and Statistics<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div></li>
+          <li data-search><span><time datetime="2025-09">2025.09</time></span><div>Head of science outreach, School of Mathematics and Statistics</div></li>
+          <li data-search><span><time datetime="2024-09">2024.09</time></span><div>Class academic representative, Information and Computing Science</div></li>
         </ul>
       </div>
+      <div class="group" id="academic-service">
+        <h3 class="subhead">Reviewing and memberships</h3>
+        <ul class="lines">
+          <li data-search><span><time datetime="2026-08">2026.08</time></span><div>Invited reviewer, IEEE CCPQT 2026</div></li>
+          <li data-search><span><time datetime="2025-06">2025.06</time></span><div>Student member, Chinese Society of Astronautics</div></li>
+        </ul>
+      </div>
+      <div class="group" id="outreach">
+        <h3 class="subhead">Public engagement and outreach</h3>
+        <ul class="lines">
+          <li data-search><span><time datetime="2026-04">2026.04</time></span><div>Presented the solar sail computing project on Hunan TV’s Duo Jin 2026.</div></li>
+          <li data-search><span><time datetime="2025-02">2025.02</time></span><div>Participated in the alumni school outreach program. The team received a university award.</div></li>
+        </ul>
+      </div>
+      </div>
+      </div>
     </section>
-    <section class="panel block" id="experience">
-      <h2>Honors &amp; Awards</h2>
-      <ul class="lines honors">
-        <li data-search><span>2026</span><div>Mathematical Contest in Modeling (MCM)</div><b>Honorable Mention</b></li>
-        <li data-search><span>2026</span><div>Challenge Cup business plan competition, NUIST</div><b>Silver</b></li>
-        <li data-search><span>2025</span><div>China International College Students’ Innovation Competition, NUIST · Embroidery project</div><b>Gold</b></li>
-        <li data-search><span>2025</span><div>China International College Students’ Innovation Competition, NUIST · Zhihu Linghuan</div><b>Bronze</b></li>
-        <li data-search><span>2025</span><div>19th NUIST Mathematical Modeling Competition</div><b>First Prize</b></li>
-        <li data-search><span>2025</span><div>Chunhui innovation and entrepreneurship program</div><b>Selected team</b></li>
-        <li data-search><span>2025</span><div>10th Nanjing student business plan competition · Solar sail supercomputer</div><b>Third Prize</b></li>
-        <li data-search><span>2025</span><div>10th Nanjing student business plan competition · Zhihu Linghuan</div><b>Merit Award</b></li>
-        <li data-search><span>2025</span><div>27th China Robot and AI Competition, provincial round · Innovation design</div><b>Merit Award</b></li>
-      </ul>
+    <section class="panel block dated" id="experience">
+      <div class="head">
+        <h2>Honors &amp; Awards</h2>
+        <button class="change-order" type="button" aria-controls="experience-entries" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4v16m-3-3 3 3 3-3M11 5h11M11 11h8M11 17h5"/></svg><span>View by date</span></button>
+      </div>
+      <div class="entries" id="experience-entries">
+      <div class="group" id="academic-awards">
+        <h3 class="subhead">Mathematics and AI competitions</h3>
+        <ul class="lines honors">
+          <li data-search><span><time datetime="2026-05">2026.05</time></span><div>Mathematical Contest in Modeling (MCM)</div><b>Honorable Mention</b></li>
+          <li data-search><span><time datetime="2025-07">2025.07</time></span><div>27th China Robot and AI Competition, provincial round · Innovation design</div><b>Merit Award</b></li>
+          <li data-search><span><time datetime="2025-06">2025.06</time></span><div>19th NUIST Mathematical Modeling Competition</div><b>First Prize</b></li>
+        </ul>
+      </div>
+      <div class="group" id="university-awards">
+        <h3 class="subhead">University innovation and entrepreneurship competitions</h3>
+        <ul class="lines honors">
+          <li data-search><span><time datetime="2026-04">2026.04</time></span><div>Challenge Cup business plan competition, NUIST</div><b>Silver</b></li>
+          <li data-search><span><time datetime="2025-06">2025.06</time></span><div>China International College Students’ Innovation Competition, NUIST · Embroidery project</div><b>Gold</b></li>
+          <li data-search><span><time datetime="2025-06">2025.06</time></span><div>China International College Students’ Innovation Competition, NUIST · Zhihu Linghuan</div><b>Bronze</b></li>
+        </ul>
+      </div>
+      <div class="group" id="venture-awards">
+        <h3 class="subhead">Entrepreneurship awards and recognition beyond NUIST</h3>
+        <ul class="lines honors">
+          <li data-search><span><time datetime="2025-12">2025.12</time></span><div>Chunhui innovation and entrepreneurship program</div><b>Selected team</b></li>
+          <li data-search><span><time datetime="2025-10">2025.10</time></span><div>10th Nanjing student business plan competition · Solar sail supercomputer</div><b>Third Prize</b></li>
+          <li data-search><span><time datetime="2025-10">2025.10</time></span><div>10th Nanjing student business plan competition · Zhihu Linghuan</div><b>Merit Award</b></li>
+        </ul>
+      </div>
+      </div>
     </section>
-    <section class="panel block" id="media">
-      <h2>Media &amp; Campus News</h2>
-      <ul class="lines media">
-        <li data-search><span>2026.09</span><div><a href="https://news.nuist.edu.cn/info/1006/131263.htm" target="_blank" rel="noopener noreferrer">Introducing student societies and extracurricular activities to first-year students<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>NUIST News</small></div></li>
-        <li data-search><span>2026.04</span><div><a href="https://news.nuist.edu.cn/info/1006/130031.htm" target="_blank" rel="noopener noreferrer">School-level project review for the 2026 innovation competition<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>NUIST News · By Xi Zha</small></div></li>
-        <li data-search><span>2026.04</span><div><a href="https://www.yangtse.com/news/wy/202604/t20260419_343802.html" target="_blank" rel="noopener noreferrer">What can an entrepreneurship program offer viewers who don’t plan to start a business?<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>Yangtse Evening Post</small></div></li>
-        <li data-search><span>2026.04</span><div><a href="https://www.yangtse.com/news/wy/202604/t20260412_341469.html" target="_blank" rel="noopener noreferrer">An aerospace challenge on the entrepreneurship show Duo Jin 2026<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>Yangtse Evening Post</small></div></li>
-        <li data-search><span>2026.04</span><div><a href="https://www.dutenews.com/n/article/10577407" target="_blank" rel="noopener noreferrer">Satellite propulsion, space computing and cross-medium flight on Duo Jin 2026<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>Shenzhen Special Zone Daily</small></div></li>
-        <li data-search><span>2026.04</span><div><a href="https://www.chinanews.com.cn/cul/2026/04-19/10606511.shtml" target="_blank" rel="noopener noreferrer">The director of Duo Jin 2026 on helping student founders spot problems<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>China News Service</small></div></li>
-        <li data-search><span>2025.06</span><div><a href="https://news.nuist.edu.cn/info/1006/126707.htm" target="_blank" rel="noopener noreferrer">Student innovation and entrepreneurship at the School of Mathematics and Statistics in 2024–2025<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>NUIST News · By Xi Zha</small></div></li>
-      </ul>
+    <section class="panel block dated" id="media">
+      <div class="head">
+        <h2>Media &amp; Campus News</h2>
+        <button class="change-order" type="button" aria-controls="media-entries" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4v16m-3-3 3 3 3-3M11 5h11M11 11h8M11 17h5"/></svg><span>View by date</span></button>
+      </div>
+      <div class="entries" id="media-entries">
+      <div class="group" id="campus-news">
+        <h3 class="subhead">Campus news</h3>
+        <ul class="lines media">
+          <li data-search><span><time datetime="2026-09-17">2026.09.17</time></span><div><a href="https://news.nuist.edu.cn/info/1006/131263.htm" target="_blank" rel="noopener noreferrer">Introducing student societies and extracurricular activities to first-year students<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>NUIST News</small></div></li>
+          <li data-search><span><time datetime="2026-04-30">2026.04.30</time></span><div><a href="https://news.nuist.edu.cn/info/1006/130031.htm" target="_blank" rel="noopener noreferrer">School-level project review for the 2026 innovation competition<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>NUIST News · By Xi Zha</small></div></li>
+          <li data-search><span><time datetime="2025-06-27">2025.06.27</time></span><div><a href="https://news.nuist.edu.cn/info/1006/126707.htm" target="_blank" rel="noopener noreferrer">Student innovation and entrepreneurship at the School of Mathematics and Statistics in 2024–2025<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>NUIST News · By Xi Zha</small></div></li>
+        </ul>
+      </div>
+      <div class="group" id="press">
+        <h3 class="subhead">Press coverage</h3>
+        <ul class="lines media">
+          <li data-search><span><time datetime="2026-04-19">2026.04.19</time></span><div><a href="https://www.yangtse.com/news/wy/202604/t20260419_343802.html" target="_blank" rel="noopener noreferrer">What can an entrepreneurship program offer viewers who don’t plan to start a business?<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>Yangtse Evening Post</small></div></li>
+          <li data-search><span><time datetime="2026-04-19">2026.04.19</time></span><div><a href="https://www.chinanews.com.cn/cul/2026/04-19/10606511.shtml" target="_blank" rel="noopener noreferrer">The director of Duo Jin 2026 on helping student founders spot problems<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>China News Service</small></div></li>
+          <li data-search><span><time datetime="2026-04-12">2026.04.12</time></span><div><a href="https://www.yangtse.com/news/wy/202604/t20260412_341469.html" target="_blank" rel="noopener noreferrer">An aerospace challenge on the entrepreneurship show Duo Jin 2026<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>Yangtse Evening Post</small></div></li>
+          <li data-search><span><time datetime="2026-04-12">2026.04.12</time></span><div><a href="https://www.dutenews.com/n/article/10577407" target="_blank" rel="noopener noreferrer">Satellite propulsion, space computing and cross-medium flight on Duo Jin 2026<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><small>Shenzhen Special Zone Daily</small></div></li>
+        </ul>
+      </div>
+      </div>
     </section>
   </main>
   <footer>
